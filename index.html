@@ -18,6 +18,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reports.css">
+  <link rel="stylesheet" href="figures.css">
   <script src="script.js" defer></script>
   <script type="application/ld+json">
   {
@@ -35,7 +36,7 @@
         "@type": "Person",
         "@id": "https://askinseherbal.github.io/#person",
         "name": "Aşkın Seher Bal",
-        "alternateName": ["Aşkın S. Bal", "Askin Seher Bal", "Askin Bal"],
+        "alternateName": ["Askin Seher Bal", "Askin Bal"],
         "url": "https://askinseherbal.github.io/",
         "description": "Physics engineer and M.Sc. Photonics student at Hochschule München, working with optical experiments, simulation and scientific computing.",
         "jobTitle": "M.Sc. Photonics student",
@@ -51,7 +52,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#home" aria-label="Aşkın S. Bal, home"><span>Aşkın S. Bal</span></a>
+      <a class="wordmark" href="#home" aria-label="Aşkın Seher Bal, home"><span>Aşkın Seher Bal</span></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button>
       <nav id="main-nav" aria-label="Main navigation">
         <a href="#about">About</a><a href="#research">Research</a><a href="#background">Background</a><a href="#contact">Contact</a>
@@ -105,19 +106,45 @@
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="research-title">From light to insight.</h2></div><p>Research and course projects across<br class="desktop-break"> lasers, optical design and materials.</p></div>
         <article class="featured-project">
-          <div class="project-visual surface-visual" role="img" aria-label="Abstract laser scan paths over a surface; conceptual illustration, not research results">
-            <svg viewBox="0 0 560 390" aria-hidden="true"><defs><linearGradient id="surface" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8d9ba4" stop-opacity=".5"/><stop offset="1" stop-color="#afbfc1" stop-opacity=".06"/></linearGradient><radialGradient id="pulse"><stop stop-color="#e8b8a4" stop-opacity=".7"/><stop offset="1" stop-color="#e8b8a4" stop-opacity="0"/></radialGradient></defs><g transform="translate(280 225) rotate(-26) skewX(30) scale(1 .63)"><rect x="-183" y="-155" width="366" height="310" fill="url(#surface)" stroke="#92a3ae" stroke-opacity=".5"/><g fill="none" stroke="#afbdc5" stroke-opacity=".5"><path d="M-183-125H183M-183-95H183M-183-65H183M-183-35H183M-183-5H183M-183 25H183M-183 55H183M-183 85H183M-183 115H183M-183 145H183"/><path d="M-150-155V155M-120-155V155M-90-155V155M-60-155V155M-30-155V155M0-155V155M30-155V155M60-155V155M90-155V155M120-155V155M150-155V155"/></g><path d="M-150 85H150V55H-150V25H150V-5H-150V-35H150V-65H-150V-95H75" stroke="#eed1c3" stroke-width="2.5" fill="none"/><circle cx="75" cy="-95" r="45" fill="url(#pulse)"/><circle cx="75" cy="-95" r="5" fill="#fff1dc"/></g><path d="M280 15 303 150" stroke="#eed1c3" stroke-width="1.5" opacity=".8"/><path d="M273 15 303 150 287 15" fill="#e1ab9f" opacity=".13"/></svg>
-            <div class="visual-label"><span>Laser–matter interaction</span><span>Concept illustration</span></div>
-          </div>
-          <div class="featured-copy"><div class="project-kicker"><span>Research project</span><span class="status-pill">In progress</span></div><h3>Modelling laser <br>surface processing.</h3><p>Developing Python simulations to study how pulse overlap, relative laser power and scan rotation affect surface topography and roughness.</p><div class="tags"><span>Python</span><span>Surface topography</span><span>Laser processing</span></div><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Research conducted under academic supervision. Simulated trends are being compared with experimental measurements; calibration and validation are ongoing.</p><p class="note">No quantitative results are presented here before validation.</p></div></details></div>
+          <figure class="project-figure project-figure--crater">
+            <a class="figure-image-link" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer" aria-label="Open the crater power series at full size (opens in a new tab)">
+              <img src="assets/figures/crater-power-series.png" width="976" height="840" loading="lazy" decoding="async" alt="Four grayscale crater rows labelled 10%, 20%, 30% and 40% laser power, with a height profile across one crater at 20% power below.">
+            </a>
+            <figcaption><span class="figure-caption">Crater morphology across laser power settings.</span><a class="figure-source" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer">Project Study · 10–40% power · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
+          </figure>
+          <div class="featured-copy"><div class="project-kicker"><span>Project Study</span><span class="status-pill">In progress</span></div><div class="featured-overview"><h3>Modelling laser <br>surface processing.</h3><div class="featured-description"><p>Developing Python simulations to study how pulse overlap, relative laser power and scan rotation affect surface topography and roughness.</p><div class="tags"><span>Python</span><span>Surface topography</span><span>Laser processing</span></div><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Research conducted under academic supervision. Simulated trends are being compared with experimental measurements; calibration and validation are ongoing.</p><p class="note">The additional figures show measured crater topography and comparisons between model outputs and experimental roughness.</p></div></details></div></div></div>
+          <details class="project-evidence"><summary>Crater analysis &amp; model comparison <span aria-hidden="true">+</span></summary><div class="evidence-gallery">
+          <figure class="project-figure">
+            <a class="figure-image-link" href="assets/figures/crater-topography-profile.png" target="_blank" rel="noopener noreferrer" aria-label="Open the crater height map and profile at full size (opens in a new tab)">
+              <img src="assets/figures/crater-topography-profile.png" width="1820" height="771" loading="lazy" decoding="async" alt="Laser-ablation crater at 20% power: a blue central pit and red raised rim in the measured height map, alongside a centre-line height profile showing the pit, rim and reference regions.">
+            </a>
+            <figcaption><span class="figure-caption">Laser-ablation crater: measured height map and centre-line profile.</span><a class="figure-source" href="assets/figures/crater-topography-profile.png" target="_blank" rel="noopener noreferrer">Project Study · 20% laser power · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
+          </figure>
+          <figure class="project-figure">
+            <a class="figure-image-link" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="Open the surface model and experiment comparison at full size (opens in a new tab)">
+              <img src="assets/figures/surface-model-comparison.png" width="1432" height="502" loading="lazy" decoding="async" alt="Model 2 and model 3 surface profiles, a simulated surface after 15 passes, and a plot comparing modelled and experimental surface roughness Sa at 80% overlap across laser power settings.">
+            </a>
+            <figcaption><span class="figure-caption">Surface profiles and roughness: model–experiment comparison.</span><a class="figure-source" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer">Project Study · ongoing calibration · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
+          </figure>
+</div></details>
         </article>
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-visual ray-visual" role="img" aria-label="Conceptual ray paths through an optical system, not a Zemax output"><svg viewBox="0 0 520 230" aria-hidden="true"><g fill="none" stroke="#6e7775" stroke-opacity=".22"><path d="M30 115H490" stroke-dasharray="4 6"/><path d="M155 30V200M350 30V200"/></g><g fill="#dce6e2" stroke="#91aba1"><path d="M175 42Q205 115 175 188Q145 115 175 42Z"/><path d="M335 62Q312 115 335 168L355 168Q332 115 355 62Z"/></g><g fill="none" stroke="#477e70" stroke-width="1.3"><path d="M30 60H173L345 104 480 145M30 87H173L345 110 480 130M30 115H480M30 143H173L345 120 480 100M30 170H173L345 126 480 85"/></g></svg><span class="mini-visual-label">Concept illustration</span></div>
+            <figure class="project-figure">
+              <a class="figure-image-link" href="assets/figures/cassegrain-ray-layout.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Cassegrain ray trace at full size (opens in a new tab)">
+                <img src="assets/figures/cassegrain-ray-layout.webp" width="1027" height="489" loading="lazy" decoding="async" alt="Blue and green ray bundles reflecting between the primary and secondary mirrors of a Cassegrain telescope, then converging toward the image plane; 100 mm scale shown.">
+              </a>
+              <figcaption><span class="figure-caption">Cassegrain telescope ray trace in Zemax OpticStudio.</span><a class="figure-source" href="assets/reports/cassegrain-field-corrector.pdf#page=9" target="_blank" rel="noopener noreferrer">Optical design report · Figure 10, p. 9<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
+            </figure>
             <div class="card-body"><p class="eyebrow">Optical design lab</p><h3>Tracing light. <br>Designing systems.</h3><p>Non-sequential ray-tracing models in Zemax OpticStudio, with stray-light and propagation analysis.</p><div class="tags"><span>Zemax OpticStudio</span><span>Ray tracing</span></div><details><summary>Project details <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Workshops covered Kellner eyepieces, Schmidt and Cassegrain telescopes, Petzval lenses and retrofocus lenses.</p></div></details><a class="project-report-link" href="#optical-reports">Browse 5 optical design reports</a></div>
           </article>
           <article class="project-card">
-            <div class="project-visual wave-visual" role="img" aria-label="Illustrative Gaussian beam intensity profile, not measured laboratory data"><svg viewBox="0 0 520 230" aria-hidden="true"><defs><linearGradient id="beam-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9d93c1" stop-opacity=".45"/><stop offset="1" stop-color="#9d93c1" stop-opacity=".02"/></linearGradient></defs><g stroke="#8a8298" stroke-opacity=".2"><path d="M40 185H480M260 32V185"/><path d="M90 180v10M175 180v10M345 180v10M430 180v10"/></g><path d="M40 185C120 185 144 178 170 150S218 45 260 45 322 122 350 150 400 185 480 185Z" fill="url(#beam-fill)"/><path d="M40 185C120 185 144 178 170 150S218 45 260 45 322 122 350 150 400 185 480 185" stroke="#71628f" stroke-width="2" fill="none"/><path d="M175 115H345" stroke="#71628f" stroke-dasharray="3 5" opacity=".6"/></svg><span class="mini-visual-label">Concept illustration</span></div>
+            <figure class="project-figure">
+              <a class="figure-image-link" href="assets/figures/beam-caustic.png" target="_blank" rel="noopener noreferrer" aria-label="Open the beam caustic measurements at full size (opens in a new tab)">
+                <img src="assets/figures/beam-caustic.png" width="989" height="590" loading="lazy" decoding="async" alt="Measured diode-laser beam radius versus distance from the lens, with red slow-axis measurements and Gaussian fit, and blue fast-axis measurements and fit.">
+              </a>
+              <figcaption><span class="figure-caption">Diode-laser beam caustics: measured radii and Gaussian fits.</span><a class="figure-source" href="assets/reports/beam-quality-m2.pdf#page=20" target="_blank" rel="noopener noreferrer">Beam Quality M² · Group 5 · Figure 4, p. 20<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
+            </figure>
             <div class="card-body"><p class="eyebrow">Laser physics & laboratory</p><h3>Characterizing <br>the beam.</h3><p>Optical alignment, autocorrelation measurements and M² analysis, supported by theoretical modelling and data analysis.</p><div class="tags"><span>Beam quality</span><span>Nonlinear optics</span></div><details><summary>Project details <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Extracted Gaussian beam parameters and analyzed nonlinear optics experiments. Laboratory work at Hochschule München included diode lasers, spectral measurements, photodiodes, optical fibers and OTDR.</p></div></details><a class="project-report-link" href="#laser-reports">Browse 4 laser physics documents</a></div>
           </article>
         </div>
@@ -291,6 +318,6 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow light">Next conversations</p><h2 id="contact-title">Let’s bring <br>ideas <em>into focus.</em></h2><p>I’m interested in working student opportunities in photonics, optical simulation and laser technology.</p></div><div class="contact-links"><p class="contact-label">Get in touch</p><a class="email-link" href="mailto:askiinseher@gmail.com">askiinseher@gmail.com</a><div class="contact-actions"><a class="button outline" href="https://www.linkedin.com/in/askin-seher-bal" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span><span class="linkedin-icon" aria-hidden="true">in</span></a><button class="copy-email" type="button" hidden>Copy email</button></div><p id="copy-status" role="status" aria-live="polite"></p><p class="contact-location">Munich, Germany · English & Turkish</p></div></div></section>
   </main>
-  <footer class="site-footer"><div class="container"><a class="footer-name" href="#home">Aşkın S. Bal <span>Photonics & optical systems</span></a><a class="back-top" href="#home">Back to top</a></div></footer>
+  <footer class="site-footer"><div class="container"><a class="footer-name" href="#home">Aşkın Seher Bal <span>Photonics & optical systems</span></a><a class="back-top" href="#home">Back to top</a></div></footer>
 </body>
 </html>

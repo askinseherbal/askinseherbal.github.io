@@ -1,0 +1,47 @@
+[
+  {
+    "file": "crater-topography-profile.png",
+    "source": "Project Study figure supplied directly by the portfolio owner",
+    "kind": "Measured crater height map and centre-line profile, after tilt and waviness removal",
+    "conditions": "20% laser power, as labelled in the supplied figure",
+    "caption": "Laser-ablation crater: measured height map and centre-line profile.",
+    "method": "Original supplied PNG copied byte-for-byte; both panels, scientific colours, axes, legends and annotations preserved.",
+    "interpretation": "Experimental measurement reference; the pit-minus-rim volume is not claimed as removal yield or simulation validation."
+  },
+  {
+    "file": "cassegrain-ray-layout.webp",
+    "source_document": "../reports/cassegrain-field-corrector.pdf",
+    "page": 9,
+    "figure": "Figure 10",
+    "kind": "Zemax ray-trace layout",
+    "caption": "Cassegrain telescope ray trace in Zemax OpticStudio.",
+    "method": "Embedded raster extracted and cropped to diagram; optical geometry, 100 mm scale and Ansys Teaching watermark retained.",
+    "interpretation": "Layout including additional surfaces after the secondary mirror; not presented as the final optimized corrector."
+  },
+  {
+    "file": "beam-caustic.png",
+    "source_document": "../reports/beam-quality-m2.pdf",
+    "page": 20,
+    "figure": "Figure 4",
+    "kind": "Measured beam radii and Gaussian fits",
+    "caption": "Diode-laser beam caustics: measured radii and Gaussian fits.",
+    "credit": "Group 5: Fangye Zheng, Yunzhao Shi, Xiaohong Li and Askin Seher Bal.",
+    "method": "Original embedded PNG extracted without cropping, resampling, recolouring or content alteration."
+  },
+  {
+    "file": "crater-power-series.png",
+    "source": "Project Study figure supplied directly by the portfolio owner",
+    "kind": "Crater rows and measured centre-line profile",
+    "conditions": "10%, 20%, 30% and 40% laser power; lower profile at 20%",
+    "method": "Original supplied PNG copied byte-for-byte; axes, legends, scientific colours and annotations preserved.",
+    "interpretation": "Results shown as ongoing project work; no claim of validated model agreement."
+  },
+  {
+    "file": "surface-model-comparison.png",
+    "source": "Project Study figure supplied directly by the portfolio owner",
+    "kind": "Modelled surface profiles and surface map; model–experiment roughness comparison",
+    "conditions": "Map labelled 15 passes (80% / 25%); roughness comparison at 80% overlap",
+    "method": "Original supplied PNG copied byte-for-byte; axes, legends, scientific colours and annotations preserved.",
+    "interpretation": "Results shown as ongoing project work; no claim of validated model agreement."
+  }
+]
