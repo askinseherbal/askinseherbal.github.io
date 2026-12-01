@@ -40,3 +40,66 @@
   .hero-grid { display: block; min-height: 0; padding: 20px 0; }
   .hero h1 { font-size: 32pt; }
 }
+
+/* Motion is progressive enhancement. Static artwork remains the default. */
+.surface-study-art { position: relative; }
+.surface-study-art .surface-motion { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; pointer-events: none; overflow: visible; }
+.surface-motion .motion-beam { opacity: .4; }
+.surface-motion .motion-packet, .surface-motion .motion-wave { opacity: 0; }
+.surface-motion .motion-impact { opacity: .35; transform-origin: 320px 381px; }
+.motion-wave { transform-origin: 0 0; transform-box: view-box; }
+.hero-motion-toggle { position: absolute; top: 10px; right: 6%; display: inline-flex; gap: 8px; align-items: center; justify-content: center; min-height: 44px; padding: 8px 12px; color: #b6c3d6; border: 1px solid #ffffff22; border-radius: 4px; background: #101a2799; font-size: .8125rem; }
+.hero-motion-toggle:hover { color: #f0edff; border-color: #b8add975; }
+.hero-motion-toggle:focus-visible { outline: 2px solid #dad0ff; outline-offset: 4px; }
+.motion-control-icon { width: 10px; height: 12px; border-left: 2px solid currentColor; border-right: 2px solid currentColor; }
+.hero[data-motion="paused"] .motion-control-icon { width: 0; height: 0; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 9px solid currentColor; border-right: 0; }
+.hero[data-motion] .motion-beam { animation: beam-breathe 6s ease-in-out infinite; }
+.hero[data-motion] .motion-packet { animation: beam-travel 6s linear infinite; }
+.hero[data-motion] .motion-impact { animation: impact-breathe 6s ease-in-out infinite; }
+.hero[data-motion] .motion-wave { animation: surface-wave 6s linear infinite; }
+.hero[data-motion="paused"] .surface-motion *, .hero[data-motion-visible="false"] .surface-motion * { animation-play-state: paused; }
+@keyframes beam-breathe { 0%, 100% { opacity: .32; } 32% { opacity: .9; } 65% { opacity: .42; } }
+@keyframes beam-travel { 0% { stroke-dashoffset: 318; opacity: 0; } 8% { opacity: .7; } 38% { stroke-dashoffset: 0; opacity: .7; } 45%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes impact-breathe { 0%, 100% { opacity: .2; transform: scale(.85); } 38% { opacity: .8; transform: scale(1.3); } 72% { opacity: .3; transform: scale(1); } }
+@media (prefers-reduced-motion: no-preference) {
+  .js .hero-copy > * { animation: hero-arrive .65s ease-out both; }
+  .js .hero-copy h1 { animation-delay: .08s; }
+  .js .hero-copy .hero-description { animation-delay: .16s; }
+  .js .hero-copy .hero-actions { animation-delay: .24s; }
+  .hero-copy:focus-within > * { animation: none; }
+}
+@keyframes hero-arrive { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero .surface-motion *, .hero .hero-copy > * { animation: none !important; }
+  .hero-motion-toggle { display: none; }
+}
+@media print { .surface-motion, .hero-motion-toggle { display: none; } }
+@keyframes surface-wave {
+  0%, 35% { opacity: 0; transform: matrix(7.28, 2.48, -6.16, 3.2, 320, 379.5); }
+  36.000% { opacity: 0.000; transform: matrix(7.280, 2.480, -6.160, 3.200, 320, 379.509); }
+  38.250% { opacity: 0.033; transform: matrix(12.664, 4.314, -10.716, 5.567, 320, 376.494); }
+  40.500% { opacity: 0.065; transform: matrix(18.048, 6.148, -15.272, 7.933, 320, 372.254); }
+  42.750% { opacity: 0.096; transform: matrix(23.433, 7.982, -19.828, 10.300, 320, 367.181); }
+  45.000% { opacity: 0.125; transform: matrix(28.817, 9.817, -24.383, 12.667, 320, 361.576); }
+  47.250% { opacity: 0.152; transform: matrix(34.201, 11.651, -28.939, 15.033, 320, 355.438); }
+  49.500% { opacity: 0.177; transform: matrix(39.585, 13.485, -33.495, 17.400, 320, 348.394); }
+  51.750% { opacity: 0.198; transform: matrix(44.969, 15.319, -38.051, 19.767, 320, 340.169); }
+  54.000% { opacity: 0.217; transform: matrix(50.353, 17.153, -42.607, 22.133, 320, 331.569); }
+  56.250% { opacity: 0.231; transform: matrix(55.738, 18.988, -47.163, 24.500, 320, 324.882); }
+  58.500% { opacity: 0.241; transform: matrix(61.122, 20.822, -51.718, 26.867, 320, 322.470); }
+  60.750% { opacity: 0.248; transform: matrix(66.506, 22.656, -56.274, 29.233, 320, 324.585); }
+  63.000% { opacity: 0.250; transform: matrix(71.890, 24.490, -60.830, 31.600, 320, 329.024); }
+  65.250% { opacity: 0.248; transform: matrix(77.274, 26.324, -65.386, 33.967, 320, 333.117); }
+  67.500% { opacity: 0.241; transform: matrix(82.658, 28.158, -69.942, 36.333, 320, 335.598); }
+  69.750% { opacity: 0.231; transform: matrix(88.043, 29.992, -74.498, 38.700, 320, 336.661); }
+  72.000% { opacity: 0.217; transform: matrix(93.427, 31.827, -79.053, 41.067, 320, 336.977); }
+  74.250% { opacity: 0.198; transform: matrix(98.811, 33.661, -83.609, 43.433, 320, 337.030); }
+  76.500% { opacity: 0.177; transform: matrix(104.195, 35.495, -88.165, 45.800, 320, 337.022); }
+  78.750% { opacity: 0.152; transform: matrix(109.579, 37.329, -92.721, 48.167, 320, 337.011); }
+  81.000% { opacity: 0.125; transform: matrix(114.963, 39.163, -97.277, 50.533, 320, 337.005); }
+  83.250% { opacity: 0.096; transform: matrix(120.348, 40.998, -101.832, 52.900, 320, 337.002); }
+  85.500% { opacity: 0.065; transform: matrix(125.732, 42.832, -106.388, 55.267, 320, 337.001); }
+  87.750% { opacity: 0.033; transform: matrix(131.116, 44.666, -110.944, 57.633, 320, 337.000); }
+  90.000% { opacity: 0.000; transform: matrix(136.500, 46.500, -115.500, 60.000, 320, 337.000); }
+  100% { opacity: 0; transform: matrix(136.5, 46.5, -115.5, 60, 320, 337); }
+}

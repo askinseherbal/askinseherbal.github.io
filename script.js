@@ -69,3 +69,31 @@ if ('IntersectionObserver' in window) {
   }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
   document.querySelectorAll('main > section[id]').forEach(section => observer.observe(section));
 }
+
+// Decorative motion stays optional and stops when the hero is off screen.
+const motionHero = document.querySelector('.hero');
+const motionButton = document.querySelector('.hero-motion-toggle');
+if (motionHero && motionButton) {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let userPaused = false;
+  let heroVisible = true;
+  function updateMotion() {
+    const paused = userPaused || reducedMotion.matches;
+    motionHero.dataset.motion = paused ? 'paused' : 'playing';
+    motionHero.dataset.motionVisible = String(heroVisible && !document.hidden);
+    motionButton.hidden = reducedMotion.matches;
+    motionButton.setAttribute('aria-label', paused ? 'Play decorative animation' : 'Pause decorative animation');
+    motionButton.querySelector('.motion-control-label').textContent = paused ? 'Play' : 'Pause';
+  }
+  motionButton.addEventListener('click', () => { userPaused = !userPaused; updateMotion(); });
+  reducedMotion.addEventListener('change', updateMotion);
+  document.addEventListener('visibilitychange', updateMotion);
+  if ('IntersectionObserver' in window) {
+    const motionObserver = new IntersectionObserver(entries => {
+      heroVisible = entries[0].isIntersecting;
+      updateMotion();
+    });
+    motionObserver.observe(motionHero);
+  }
+  updateMotion();
+}

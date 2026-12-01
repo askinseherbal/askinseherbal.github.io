@@ -19,8 +19,8 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reports.css">
   <link rel="stylesheet" href="figures.css">
-  <link rel="stylesheet" href="hero.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="hero.css?v=motion-1">
+  <script src="script.js?v=motion-1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,6 +73,17 @@
         <figure class="hero-figure">
           <div class="surface-study-art">
             <img src="assets/surface-study.svg" width="640" height="560" fetchpriority="high" alt="An original artistic study of laser–surface interaction: a fine beam meets a contoured surface with a central crater. Inspired by my research; not a measured result.">
+            <svg class="surface-motion" viewBox="0 0 640 560" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="motion-beam-gradient" x1="320" y1="99" x2="320" y2="381" gradientUnits="userSpaceOnUse"><stop stop-color="#c4b8ff" stop-opacity="0"/><stop offset=".55" stop-color="#c4b8ff" stop-opacity=".36"/><stop offset="1" stop-color="#d8f6ff" stop-opacity=".8"/></linearGradient>
+                <radialGradient id="motion-impact-gradient"><stop stop-color="#c5e5ff" stop-opacity=".46"/><stop offset="1" stop-color="#a0d4f0" stop-opacity="0"/></radialGradient>
+              </defs>
+              <g class="motion-beam"><path d="M306 110L320 381L334 110Z" fill="url(#motion-beam-gradient)" opacity=".14"/><path d="M320 99V381" stroke="url(#motion-beam-gradient)" stroke-width="1.3"/></g>
+              <path class="motion-packet" d="M320 99V381" stroke="#d7efff" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="18 300"/>
+              <ellipse class="motion-impact" cx="320" cy="381" rx="25" ry="11" fill="url(#motion-impact-gradient)"/>
+              <circle class="motion-wave" cx="0" cy="0" r="1" fill="none" stroke="#bfc6fb" stroke-width=".9" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <button class="hero-motion-toggle" type="button" aria-label="Pause decorative animation" hidden><span class="motion-control-icon" aria-hidden="true"></span><span class="motion-control-label">Pause</span></button>
           </div>
           <figcaption><span>Light meets matter.</span><a class="hero-study-link" href="#research">Explore the surface study</a></figcaption>
         </figure>

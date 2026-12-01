@@ -4,15 +4,17 @@ An English portfolio covering photonics, optical design, physics research, educa
 
 ## Editing
 
-- `index.html`: content, project details, contact links and search metadata.
+- `index.html`: content, project details, contact links, search metadata and the decorative inline SVG motion overlay.
 - `styles.css`, `hero.css`, `reports.css` and `figures.css`: responsive layout, hero design, report listings and project-figure styling.
-- `script.js`: navigation and email-copy interactions.
+- `script.js`: navigation, email copying and optional hero-motion controls.
 - `assets/reports/`: the ten portfolio PDFs, unchanged by the visual updates.
-- `assets/surface-study.svg`: bespoke decorative wireframe and laser-surface artwork for the “Reading the traces of light.” hero.
+- `assets/surface-study.svg`: static decorative wireframe and laser-surface artwork beneath the “Reading the traces of light.” hero's motion overlay.
 - `assets/figures/`: six project figures: three user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics and calculated band alignments from the TÜBİTAK final report.
 - `assets/figures/sources.json`: figure provenance, measurement/model distinctions and extraction notes.
 
 Open `index.html` in a browser to preview the site. PDF links work without JavaScript. The original CV is not included.
+
+Optional CSS motion adds a subtle beam pulse, travelling light, a wave following the surface and a brief text entrance. A native Pause/Play button controls the loop; motion stops when the hero is offscreen or the tab is in the background. Reduced-motion preferences and disabled JavaScript keep the hero static. No animation dependencies are required. The `hero.css` and `script.js` version query strings in `index.html` intentionally refresh browser caches; the underlying filenames stay unchanged.
 
 ## GitHub Pages
 
