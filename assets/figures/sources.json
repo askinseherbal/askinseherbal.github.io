@@ -43,5 +43,17 @@
     "conditions": "Map labelled 15 passes (80% / 25%); roughness comparison at 80% overlap",
     "method": "Original supplied PNG copied byte-for-byte; axes, legends, scientific colours and annotations preserved.",
     "interpretation": "Results shown as ongoing project work; no claim of validated model agreement."
+  },
+  {
+    "file": "band-alignments.webp",
+    "source_document": "../reports/tubitak-2209a-final-report.pdf",
+    "page": 17,
+    "figure": "Figure 7",
+    "kind": "Calculated band-alignment schematic",
+    "caption": "Calculated band alignments in ZnS/Ga₂STe and ZnS/Ga₂SeTe heterostructures.",
+    "alt": "Band-alignment schematic comparing type-II ZnS/Ga₂STe with type-I ZnS/Ga₂SeTe, including Fermi and vacuum levels.",
+    "credit": "TÜBİTAK 2209/A final report, project leader Aşkın Seher Bal. Figure 7 appears in the study's results; its caption contains no external figure attribution.",
+    "method": "Rendered PDF page 17, cropped to the complete figure and proportionally resized to 1400 × 513 pixels. Scientific colours, arrows, numerical values and English labels retained; saved as lossless WebP.",
+    "interpretation": "Theoretical calculation results as presented in the source report, not experimental measurements."
   }
 ]

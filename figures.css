@@ -76,3 +76,6 @@ a.figure-source:hover { color: #61508e; text-decoration-color: currentColor; }
   .featured-project .figure-image-link { min-height: 0; }
   .project-figure figcaption { background: white; }
 }
+
+.thesis-figure { margin-block: 24px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.thesis-figure .figure-image-link { padding: 22px 18px; }

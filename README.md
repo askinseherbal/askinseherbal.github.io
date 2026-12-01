@@ -5,10 +5,11 @@ An English portfolio covering photonics, optical design, physics research, educa
 ## Editing
 
 - `index.html`: content, project details, contact links and search metadata.
-- `styles.css`, `reports.css` and `figures.css`: responsive layout, report listings and project-figure styling.
+- `styles.css`, `hero.css`, `reports.css` and `figures.css`: responsive layout, hero design, report listings and project-figure styling.
 - `script.js`: navigation and email-copy interactions.
-- `assets/reports/`: the ten portfolio PDFs.
-- `assets/figures/`: three user-supplied Project Study figures, a Cassegrain ray-trace layout and measured beam caustics.
+- `assets/reports/`: the ten portfolio PDFs, unchanged by the visual updates.
+- `assets/surface-study.svg`: bespoke decorative wireframe and laser-surface artwork for the “Reading the traces of light.” hero.
+- `assets/figures/`: six project figures: three user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics and calculated band alignments from the TÜBİTAK final report.
 - `assets/figures/sources.json`: figure provenance, measurement/model distinctions and extraction notes.
 
 Open `index.html` in a browser to preview the site. PDF links work without JavaScript. The original CV is not included.
@@ -25,4 +26,4 @@ No custom domain, build command or paid hosting plan is required. Keep `.nojekyl
 
 The canonical URL, Open Graph URL and structured data in `index.html`, the sitemap URL in `robots.txt`, and the page location in `sitemap.xml` are set to `https://askinseherbal.github.io/`. Update them together if the GitHub username or hosting address changes.
 
-Project figures show experimental measurements, simulations and optical layouts, identified in their captions and source notes. The hero illustration remains decorative and is not measurement or simulation data. Reports retain their author credits. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
+Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and source notes. The hero artwork is decorative, not a measured result or simulation output. Reports retain their author credits. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
