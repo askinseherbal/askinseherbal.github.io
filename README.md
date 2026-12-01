@@ -14,7 +14,7 @@ An English portfolio covering photonics, optical design, physics research, educa
 
 Open `index.html` in a browser to preview the site. PDF links work without JavaScript. The original CV is not included.
 
-Optional CSS motion adds a subtle beam pulse, travelling light, a wave following the surface and a brief text entrance. A native Pause/Play button controls the loop; motion stops when the hero is offscreen or the tab is in the background. Reduced-motion preferences and disabled JavaScript keep the hero static. No animation dependencies are required. The `hero.css` and `script.js` version query strings in `index.html` intentionally refresh browser caches; the underlying filenames stay unchanged.
+Optional CSS motion adds a subtle beam pulse, travelling light, a wave following the surface and a brief text entrance. Click or tap the artwork to pause the loop, then activate it again to resume. The artwork is a native button with no separate visible control; keyboard users can focus it and press Enter or Space. Motion also pauses when the hero is offscreen or the tab is in the background. Reduced-motion preferences and disabled JavaScript keep the artwork visible and static, with interaction disabled. No animation dependencies are required. The `hero.css` and `script.js` version query strings in `index.html` intentionally refresh browser caches; the underlying filenames stay unchanged.
 
 ## GitHub Pages
 

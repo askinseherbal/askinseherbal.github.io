@@ -48,11 +48,6 @@
 .surface-motion .motion-packet, .surface-motion .motion-wave { opacity: 0; }
 .surface-motion .motion-impact { opacity: .35; transform-origin: 320px 381px; }
 .motion-wave { transform-origin: 0 0; transform-box: view-box; }
-.hero-motion-toggle { position: absolute; top: 10px; right: 6%; display: inline-flex; gap: 8px; align-items: center; justify-content: center; min-height: 44px; padding: 8px 12px; color: #b6c3d6; border: 1px solid #ffffff22; border-radius: 4px; background: #101a2799; font-size: .8125rem; }
-.hero-motion-toggle:hover { color: #f0edff; border-color: #b8add975; }
-.hero-motion-toggle:focus-visible { outline: 2px solid #dad0ff; outline-offset: 4px; }
-.motion-control-icon { width: 10px; height: 12px; border-left: 2px solid currentColor; border-right: 2px solid currentColor; }
-.hero[data-motion="paused"] .motion-control-icon { width: 0; height: 0; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 9px solid currentColor; border-right: 0; }
 .hero[data-motion] .motion-beam { animation: beam-breathe 6s ease-in-out infinite; }
 .hero[data-motion] .motion-packet { animation: beam-travel 6s linear infinite; }
 .hero[data-motion] .motion-impact { animation: impact-breathe 6s ease-in-out infinite; }
@@ -71,9 +66,8 @@
 @keyframes hero-arrive { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   .hero .surface-motion *, .hero .hero-copy > * { animation: none !important; }
-  .hero-motion-toggle { display: none; }
 }
-@media print { .surface-motion, .hero-motion-toggle { display: none; } }
+@media print { .surface-motion { display: none; } }
 @keyframes surface-wave {
   0%, 35% { opacity: 0; transform: matrix(7.28, 2.48, -6.16, 3.2, 320, 379.5); }
   36.000% { opacity: 0.000; transform: matrix(7.280, 2.480, -6.160, 3.200, 320, 379.509); }
@@ -103,3 +97,8 @@
   90.000% { opacity: 0.000; transform: matrix(136.500, 46.500, -115.500, 60.000, 320, 337.000); }
   100% { opacity: 0; transform: matrix(136.5, 46.5, -115.5, 60, 320, 337); }
 }
+
+/* The artwork itself is the control; no separate button is drawn. */
+button.surface-study-art { display: block; padding: 0; border: 0; background: transparent; color: inherit; text-align: inherit; appearance: none; cursor: pointer; }
+button.surface-study-art:disabled { cursor: default; }
+button.surface-study-art:focus-visible { outline: 2px solid #dad0ff; outline-offset: 4px; border-radius: 4px; }

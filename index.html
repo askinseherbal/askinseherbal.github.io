@@ -19,8 +19,8 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reports.css">
   <link rel="stylesheet" href="figures.css">
-  <link rel="stylesheet" href="hero.css?v=motion-1">
-  <script src="script.js?v=motion-1" defer></script>
+  <link rel="stylesheet" href="hero.css?v=motion-2">
+  <script src="script.js?v=motion-2" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,7 +71,7 @@
           <div class="hero-actions"><a class="button primary" href="#research">Explore my work</a><a class="text-link light-link" href="#contact">Let’s connect</a></div>
         </div>
         <figure class="hero-figure">
-          <div class="surface-study-art">
+          <button class="surface-study-art hero-motion-toggle" type="button" aria-label="Decorative laser-surface study" aria-describedby="motion-instructions" disabled>
             <img src="assets/surface-study.svg" width="640" height="560" fetchpriority="high" alt="An original artistic study of laser–surface interaction: a fine beam meets a contoured surface with a central crater. Inspired by my research; not a measured result.">
             <svg class="surface-motion" viewBox="0 0 640 560" aria-hidden="true" focusable="false">
               <defs>
@@ -83,8 +83,8 @@
               <ellipse class="motion-impact" cx="320" cy="381" rx="25" ry="11" fill="url(#motion-impact-gradient)"/>
               <circle class="motion-wave" cx="0" cy="0" r="1" fill="none" stroke="#bfc6fb" stroke-width=".9" vector-effect="non-scaling-stroke"/>
             </svg>
-            <button class="hero-motion-toggle" type="button" aria-label="Pause decorative animation" hidden><span class="motion-control-icon" aria-hidden="true"></span><span class="motion-control-label">Pause</span></button>
-          </div>
+          </button>
+          <span class="sr-only" id="motion-instructions">Activate the artwork to pause or resume the decorative animation.</span>
           <figcaption><span>Light meets matter.</span><a class="hero-study-link" href="#research">Explore the surface study</a></figcaption>
         </figure>
       </div>

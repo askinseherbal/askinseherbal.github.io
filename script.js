@@ -81,9 +81,9 @@ if (motionHero && motionButton) {
     const paused = userPaused || reducedMotion.matches;
     motionHero.dataset.motion = paused ? 'paused' : 'playing';
     motionHero.dataset.motionVisible = String(heroVisible && !document.hidden);
-    motionButton.hidden = reducedMotion.matches;
-    motionButton.setAttribute('aria-label', paused ? 'Play decorative animation' : 'Pause decorative animation');
-    motionButton.querySelector('.motion-control-label').textContent = paused ? 'Play' : 'Pause';
+    motionButton.disabled = reducedMotion.matches;
+    motionButton.setAttribute('aria-label', reducedMotion.matches ? 'Decorative laser-surface study; motion disabled' : paused ? 'Play decorative animation' : 'Pause decorative animation');
+    motionButton.title = reducedMotion.matches ? 'Decorative laser-surface study' : paused ? 'Click to resume animation' : 'Click to pause animation';
   }
   motionButton.addEventListener('click', () => { userPaused = !userPaused; updateMotion(); });
   reducedMotion.addEventListener('change', updateMotion);
