@@ -13,12 +13,11 @@ Open `index.html` in a browser to preview the site. PDF links work without JavaS
 
 ## GitHub Pages
 
-The intended repository is `askinseherbal/askinseherbal.github.io`, and the intended public address is `https://askinseherbal.github.io/`. These are prepared targets; this file does not confirm that publication has completed.
+Live at [askinseherbal.github.io](https://askinseherbal.github.io/), published on 1 December 2026. Editable source: [askinseherbal/askinseherbal.github.io](https://github.com/askinseherbal/askinseherbal.github.io). The site and all ten PDFs were verified publicly accessible.
 
-1. Create the public repository `askinseherbal.github.io` under the `askinseherbal` account.
-2. Upload this folder's contents to the repository root, including `index.html`, both stylesheets, `script.js`, `assets/`, `robots.txt`, `sitemap.xml` and `.nojekyll`.
-3. Open Settings → Pages. Choose Deploy from a branch, select `main` and `/(root)`, then save.
-4. Wait for the Pages deployment to finish, then check `https://askinseherbal.github.io/` and its PDF links.
+GitHub Pages publishes from the `main` branch and repository root. HTTPS is enforced. To update the site, edit the files and commit to `main`; GitHub automatically republishes the site. Keep `index.html` and `.nojekyll` at the repository root, with the PDFs in `assets/reports/`.
+
+After an update, wait for the Pages deployment to finish and check the live page and affected PDF links.
 
 No custom domain, build command or paid hosting plan is required. Keep `.nojekyll` in the root.
 
