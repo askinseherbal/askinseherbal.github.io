@@ -1,12 +1,26 @@
 [
   {
     "file": "crater-topography-profile.png",
-    "source": "Project Study figure supplied directly by the portfolio owner",
+    "source": "New Project Study measurement figure supplied directly by the portfolio owner on 4 December 2026",
     "kind": "Measured crater height map and centre-line profile, after tilt and waviness removal",
-    "conditions": "20% laser power, as labelled in the supplied figure",
-    "caption": "Laser-ablation crater: measured height map and centre-line profile.",
+    "conditions": "20% laser power and 200 ns, as labelled in the supplied figure",
+    "caption": "Newly measured crater: height map and centre-line profile after tilt and waviness removal.",
     "method": "Original supplied PNG copied byte-for-byte; both panels, scientific colours, axes, legends and annotations preserved.",
-    "interpretation": "Experimental measurement reference; the pit-minus-rim volume is not claimed as removal yield or simulation validation."
+    "interpretation": "Experimental measurement reference; pit-minus-rim volume is not claimed as removal yield or simulation validation. No quantitative uncertainty was supplied with this new figure.",
+    "alt": "Newly measured crater at 20% laser power and 200 ns: height map and centre-line profile after tilt and waviness removal. Pit volume 1,316 µm³, rim volume 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 times the pit radius; mean floor depth 2.43 µm.",
+    "reported_values": {
+      "pit_volume_um3": 1316,
+      "rim_volume_um3": 410,
+      "pit_minus_rim_volume_um3": 906,
+      "volume_region": "Within 1.7 times the pit radius",
+      "mean_floor_depth_um": 2.43
+    },
+    "dimensions_px": [
+      2313,
+      949
+    ],
+    "sha256": "adda2a0da85496d58d5502ca8650d4677693e1bf8b0c22ba4e4c8bd4585075ba",
+    "replacement_note": "Replaces the earlier displayed crater measurement at the owner’s request. This is a new measurement, not a recalculation of the earlier dataset."
   },
   {
     "file": "cassegrain-ray-layout.webp",

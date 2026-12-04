@@ -29,3 +29,5 @@ No custom domain, build command or paid hosting plan is required. Keep `.nojekyl
 The canonical URL, Open Graph URL and structured data in `index.html`, the sitemap URL in `robots.txt`, and the page location in `sitemap.xml` are set to `https://askinseherbal.github.io/`. Update them together if the GitHub username or hosting address changes.
 
 Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and source notes. The hero artwork is decorative, not a measured result or simulation output. Reports retain their author credits. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
+
+The crater height-map/profile was replaced on 4 December 2026 with a newly supplied measurement at 20% laser power and 200 ns. The original PNG is preserved byte-for-byte, with matching dimensions, caption and accessible description. The plot reports pit 1,316 µm³, rim 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 r; mean floor depth is 2.43 µm. This replacement does not claim that the earlier measurement uncertainty was resolved.
