@@ -293,3 +293,6 @@ html[data-theme="light"] nav .nav-contact:hover { color:#fff; }
   .wordmark strong { font-size:.9375rem; }
   .header-inner { gap:8px; }
 }
+@media (min-width:361px) and (max-width:420px) {
+  .wordmark small { max-width:165px; }
+}
