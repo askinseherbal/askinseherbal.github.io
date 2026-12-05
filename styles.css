@@ -278,7 +278,7 @@ details[open]>summary>span { transform:rotate(45deg); }
 /* Compact navigation starts before the full desktop header becomes crowded. */
 html[data-theme="light"] .skip-link,
 html[data-theme="light"] nav .nav-contact:hover { color:#fff; }
-@media (max-width:960px) {
+@media (max-width:1080px) {
   .header-inner { min-height:76px; flex-wrap:wrap; gap:12px; padding-block:12px; }
   .header-controls { margin-left:auto; }
   html:not(.js) .site-header { position:static; }
@@ -295,4 +295,20 @@ html[data-theme="light"] nav .nav-contact:hover { color:#fff; }
 }
 @media (min-width:361px) and (max-width:420px) {
   .wordmark small { max-width:165px; }
+}
+
+/* Native links provide a complete, indexable page in each language. */
+.language-switch { display:flex; align-items:center; gap:3px; border-left:1px solid var(--line); padding-left:13px; }
+nav .language-switch a { display:inline-flex; align-items:center; justify-content:center; min-width:36px; min-height:40px; padding:7px; color:var(--muted); font-size:.8rem; }
+nav .language-switch a[aria-current="page"] { color:var(--accent); background:var(--accent-soft); box-shadow:inset 0 -2px var(--accent); }
+nav .language-switch a:hover { color:var(--accent); }
+html[lang="de"] h1,html[lang="de"] h2,html[lang="de"] h3,html[lang="de"] h4,html[lang="de"] h5 { hyphens:auto; overflow-wrap:break-word; }
+html[lang="de"] .hero h1 { font-size:clamp(3rem,4.7vw,4.3rem); }
+html[lang="de"] .hero-description { hyphens:auto; }
+@media (max-width:1080px) {
+  .language-switch { margin-top:10px; padding:13px 6px 0; border-left:0; border-top:1px solid var(--line); gap:8px; }
+  nav .language-switch a { min-width:44px; min-height:44px; }
+}
+@media (max-width:560px) {
+  html[lang="de"] .hero h1 { font-size:clamp(2.4rem,9.5vw,3.7rem); }
 }

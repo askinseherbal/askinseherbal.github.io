@@ -29,6 +29,43 @@
   }
   if (typeof document === 'undefined') return;
 
+  const german = document.documentElement.lang === 'de';
+  const copy = german ? {
+    envelope: '1/e² INTENSITÄTSHÜLLE',
+    phase: 'PHASENBEWEGUNG: SCHEMATISCH',
+    nanometres: 'Nanometer',
+    radius: 'Mikrometer Radius',
+    description: 'Ideale Gauß-Strahlausbreitung · 1/e²-Intensitätsradius. Die Achsen sind unterschiedlich skaliert. Die Phasenbewegung ist schematisch und kein Messergebnis.',
+    instructions: 'Mit den Reglern erkunden. Zum Anhalten oder Fortsetzen der Bewegung auf die Grafik klicken.',
+    reducedInstructions: 'Mit den Reglern erkunden. Die Animation ist entsprechend deiner Einstellung für reduzierte Bewegung deaktiviert.',
+    reducedLabel: 'Gauß-Strahlgrafik. Animation aufgrund der Einstellung für reduzierte Bewegung deaktiviert.',
+    resumeLabel: 'Gauß-Strahlanimation fortsetzen',
+    pauseLabel: 'Gauß-Strahlanimation anhalten',
+    reducedTitle: 'Animation durch die Einstellung für reduzierte Bewegung deaktiviert',
+    resumeTitle: 'Phasenanimation fortsetzen',
+    pauseTitle: 'Phasenanimation anhalten'
+  } : {
+    envelope: '1/e² INTENSITY ENVELOPE',
+    phase: 'PHASE MOTION: ILLUSTRATIVE',
+    nanometres: 'nanometres',
+    radius: 'micrometres radius',
+    description: 'Ideal Gaussian propagation · 1/e² intensity radius. Axes use different scales. Phase motion is illustrative, not a measured result.',
+    instructions: 'Adjust the sliders to explore. Click the plot to pause or resume motion.',
+    reducedInstructions: 'Adjust the sliders to explore. Animation is disabled by your reduced-motion setting.',
+    reducedLabel: 'Gaussian beam plot. Animation disabled by reduced-motion preference.',
+    resumeLabel: 'Resume Gaussian beam animation',
+    pauseLabel: 'Pause Gaussian beam animation',
+    reducedTitle: 'Motion disabled by your reduced-motion setting',
+    resumeTitle: 'Resume phase animation',
+    pauseTitle: 'Pause phase animation'
+  };
+  const numberFormat = digits => new Intl.NumberFormat(german ? 'de-DE' : 'en-US', {
+    minimumFractionDigits: digits, maximumFractionDigits: digits, useGrouping: false
+  });
+  const integers = numberFormat(0);
+  const oneDecimal = numberFormat(1);
+  const twoDecimals = numberFormat(2);
+
   const canvas = document.getElementById('beam-canvas');
   const toggle = document.getElementById('beam-toggle');
   const wavelength = document.getElementById('beam-wavelength');
@@ -45,6 +82,7 @@
     divergence: document.getElementById('divergence-value')
   };
   const description = document.getElementById('beam-description');
+  const instructions = document.getElementById('beam-instructions');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const WIDTH = 720;
   const HEIGHT = 330;
@@ -111,7 +149,7 @@
     context.textBaseline = 'middle';
     context.textAlign = 'left';
     context.fillStyle = palette.muted;
-    context.fillText('1/e² INTENSITY ENVELOPE', fontScale > 1.3 ? 100 : plot.left, 22);
+    context.fillText(copy.envelope, fontScale > 1.3 ? 100 : plot.left, 22);
     context.textAlign = 'right';
     context.fillText('M² = 1', plot.right, 22);
 
@@ -136,7 +174,7 @@
     context.textAlign = 'right';
     context.fillText('z (mm)', plot.right, 313);
     context.textAlign = 'left';
-    context.fillText('PHASE MOTION: ILLUSTRATIVE', plot.left, 313);
+    context.fillText(copy.phase, plot.left, 313);
 
     const gradient = context.createLinearGradient(plot.left, plot.top, plot.right, plot.bottom);
     gradient.addColorStop(0, palette.accent);
@@ -235,20 +273,17 @@
     const waistUm = Number(waist.value);
     beam = calculateGaussianBeam(wavelengthNm, waistUm);
     const values = {
-      wavelength: `${wavelengthNm} nm`,
-      waist: `${waistUm} µm`,
-      rayleigh: `${(beam.rayleighM * 1e3).toFixed(2)} mm`,
-      divergence: `${(beam.divergenceRad * 1e3).toFixed(1)} mrad`
+      wavelength: `${integers.format(wavelengthNm)} nm`,
+      waist: `${integers.format(waistUm)} µm`,
+      rayleigh: `${twoDecimals.format(beam.rayleighM * 1e3)} mm`,
+      divergence: `${oneDecimal.format(beam.divergenceRad * 1e3)} mrad`
     };
     for (const key of Object.keys(outputs)) {
       if (outputs[key]) outputs[key].textContent = values[key];
     }
-    wavelength.setAttribute('aria-valuetext', `${wavelengthNm} nanometres`);
-    waist.setAttribute('aria-valuetext', `${waistUm} micrometres radius`);
-    if (description) {
-      description.textContent = 'Ideal Gaussian propagation · 1/e² intensity radius. ' +
-        'Axes use different scales. Phase motion is illustrative, not a measured result.';
-    }
+    wavelength.setAttribute('aria-valuetext', `${integers.format(wavelengthNm)} ${copy.nanometres}`);
+    waist.setAttribute('aria-valuetext', `${integers.format(waistUm)} ${copy.radius}`);
+    if (description) description.textContent = copy.description;
     draw();
   }
 
@@ -268,10 +303,10 @@
   function updateMotion() {
     toggle.disabled = reducedMotion.matches;
     toggle.setAttribute('aria-label', reducedMotion.matches
-      ? 'Gaussian beam plot. Animation disabled by reduced-motion preference.'
-      : userPaused ? 'Resume Gaussian beam animation' : 'Pause Gaussian beam animation');
-    toggle.title = reducedMotion.matches ? 'Motion disabled by your reduced-motion setting'
-      : userPaused ? 'Resume phase animation' : 'Pause phase animation';
+      ? copy.reducedLabel : userPaused ? copy.resumeLabel : copy.pauseLabel);
+    toggle.title = reducedMotion.matches ? copy.reducedTitle
+      : userPaused ? copy.resumeTitle : copy.pauseTitle;
+    if (instructions) instructions.textContent = reducedMotion.matches ? copy.reducedInstructions : copy.instructions;
     if (panel) panel.dataset.motion = reducedMotion.matches || userPaused ? 'paused' : 'playing';
     if (frame !== null) { window.cancelAnimationFrame(frame); frame = null; }
     lastTime = null;

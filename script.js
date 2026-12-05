@@ -2,10 +2,31 @@
 'use strict';
 document.documentElement.classList.add('js');
 
+const german = document.documentElement.lang === 'de';
+const uiText = german ? {
+  light: 'Zum hellen Design wechseln', dark: 'Zum dunklen Design wechseln',
+  copied: 'E-Mail-Adresse kopiert.', copyFailed: 'Bitte die E-Mail-Adresse oben markieren und kopieren.'
+} : {
+  light: 'Switch to light theme', dark: 'Switch to dark theme',
+  copied: 'Email address copied.', copyFailed: 'Please select the email address above to copy it.'
+};
+
+// Real pages remain usable without JavaScript; keep the current section when changing language.
+const languageLinks = Array.from(document.querySelectorAll('[data-language-link]'));
+function updateLanguageLinks() {
+  languageLinks.forEach(link => {
+    const url = new URL(link.href);
+    url.hash = window.location.hash;
+    link.href = url.href;
+  });
+}
+updateLanguageLinks();
+window.addEventListener('hashchange', updateLanguageLinks);
+
 const themeButton = document.querySelector('.theme-toggle');
 function updateTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  const action = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+  const action = theme === 'dark' ? uiText.light : uiText.dark;
   if (themeButton) { themeButton.setAttribute('aria-label', action); themeButton.title = action; }
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#080e18' : '#f5f8fa');
   window.dispatchEvent(new Event('portfolio-theme-change'));
@@ -22,7 +43,7 @@ if (themeButton) {
 
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#main-nav');
-const mobile = window.matchMedia('(max-width: 960px)');
+const mobile = window.matchMedia('(max-width: 1080px)');
 function closeMenu(returnFocus = false) {
   nav?.classList.remove('is-open');
   menuButton?.setAttribute('aria-expanded', 'false');
@@ -59,8 +80,8 @@ const emailLink = document.querySelector('.email-link');
 if (copyButton && copyStatus && emailLink && navigator.clipboard && window.isSecureContext) {
   copyButton.hidden = false;
   copyButton.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(emailLink.textContent.trim()); copyStatus.textContent = 'Email address copied.'; }
-    catch (_) { copyStatus.textContent = 'Please select the email address above to copy it.'; }
+    try { await navigator.clipboard.writeText(emailLink.textContent.trim()); copyStatus.textContent = uiText.copied; }
+    catch (_) { copyStatus.textContent = uiText.copyFailed; }
   });
 }
 
