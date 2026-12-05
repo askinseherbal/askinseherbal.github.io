@@ -53,3 +53,9 @@ The crater height-map/profile was replaced on 4 December 2026 with a newly suppl
 English is served at /; German at /de/. The EN / DE links are in the main navigation (inside the Menu on narrow screens). They work without JavaScript; with JavaScript, the current section anchor is preserved. Each URL renders its own full-language HTML, title, description, canonical URL, Open Graph locale and JSON-LD. Reciprocal hreflang links and sitemap entries describe both editions. There is no browser-language redirect.
 
 The shared script.js and eam.js select interface copy from the document language. German beam readouts use decimal commas. The theme preference is shared across editions. Scientific figures and ten report PDFs remain unchanged in their original languages; the German page translates the surrounding descriptions and captions only. Translating the website does not add German to the owner’s stated language proficiency.
+
+## Star background
+
+Both language editions share an original decorative star field. `stars.js` draws deterministic stars with subtle shimmer and slow depth-dependent drift, while `styles.css` adds faint turquoise/violet atmospheric gradients. This is decorative artwork, not an astronomical map or research result. `assets/starfield.svg` provides a static no-JavaScript fallback.
+
+The star button in the lower-right corner pauses/resumes the background and remembers the preference across pages. Its accessible label follows the page language. Reduced-motion preferences and the light theme use a static drawing; the control is hidden when there is no animation to pause. Hidden tabs stop the animation. Drawing is capped at 30 frames per second, with fewer stars and a lower pixel-density cap on narrow screens. The background ignores pointer input, stays out of the accessibility tree and is omitted when printing. Scientific figures and the separate Gaussian beam explorer remain unchanged.

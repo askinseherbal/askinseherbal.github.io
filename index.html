@@ -20,9 +20,10 @@
   <title>Aşkın Seher Bal — Photonics & Optical Systems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="styles.css?v=i18n-1">
+  <link rel="stylesheet" href="styles.css?v=stars-1">
   <script src="script.js?v=i18n-1" defer></script>
   <script src="beam.js?v=i18n-1" defer></script>
+  <script src="stars.js?v=stars-1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -52,6 +53,7 @@
   </script>
 </head>
 <body>
+  <div class="cosmos-background" aria-hidden="true"><div class="cosmos-static"></div><canvas id="starfield"></canvas></div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -336,5 +338,6 @@
     <div class="dialog-footer"><p id="dialog-caption"></p><a id="dialog-original" target="_blank" rel="noopener noreferrer">Open original image<span class="sr-only"> (opens in a new tab)</span></a></div>
   </dialog>
   <footer class="site-footer"><div class="container"><a class="footer-name" href="#home">Aşkın Seher Bal <span>Photonics & optical systems</span></a><a class="back-top" href="#home">Back to top</a></div></footer>
+  <button class="star-motion-toggle" type="button" aria-label="Pause star animation" title="Pause star animation" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 2 1.8 5.2L16 9l-5.2 1.8L9 16l-1.8-5.2L2 9l5.2-1.8Z" stroke="currentColor" stroke-width="1.2"/><path class="star-pause-symbol" d="M17 16v6m4-6v6" stroke="currentColor" stroke-width="1.5"/><path class="star-play-symbol" d="m17 16 5 3-5 3Z" fill="currentColor"/></svg></button>
 </body>
 </html>
