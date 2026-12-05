@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +7,8 @@
   <meta name="author" content="Aşkın Seher Bal">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://askinseherbal.github.io/">
-  <meta name="theme-color" content="#101a27">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#080e18">
+  <meta name="color-scheme" content="dark light">
   <meta property="og:title" content="Aşkın Seher Bal — Photonics & Optical Systems">
   <meta property="og:description" content="Aşkın Seher Bal — physics engineer and M.Sc. Photonics student at Hochschule München. Explore optical design, laser physics and research projects.">
   <meta property="og:type" content="website">
@@ -16,11 +16,10 @@
   <meta property="og:locale" content="en_US">
   <title>Aşkın Seher Bal — Photonics & Optical Systems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="reports.css">
-  <link rel="stylesheet" href="figures.css">
-  <link rel="stylesheet" href="hero.css?v=motion-2">
-  <script src="script.js?v=motion-2" defer></script>
+  <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
+  <link rel="stylesheet" href="styles.css?v=lab-1">
+  <script src="script.js?v=lab-1" defer></script>
+  <script src="beam.js?v=lab-1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -53,11 +52,15 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#home" aria-label="Aşkın Seher Bal, home"><span>Aşkın Seher Bal</span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button>
-      <nav id="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#background">Background</a><a href="#contact">Contact</a>
-      </nav>
+      <a class="wordmark" href="#home" aria-label="Aşkın Seher Bal, home">
+        <svg class="brand-optic" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M1 21h40M8 11l26 20M8 31l26-20" stroke="currentColor" stroke-opacity=".35"/><ellipse cx="21" cy="21" rx="8" ry="17" stroke="currentColor"/><circle cx="21" cy="21" r="3" fill="currentColor"/></svg>
+        <span><strong>Aşkın Seher Bal</strong><small>Physics engineer · M.Sc. Photonics</small></span>
+      </a>
+      <nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Expertise</a><a href="#research">Research</a><a href="#background">Background</a><a class="nav-contact" href="#contact">Contact</a></nav>
+      <div class="header-controls">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme" hidden><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg></button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button>
+      </div>
     </div>
   </header>
 
@@ -65,45 +68,53 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow light">Physics engineer · M.Sc. Photonics</p>
-          <h1 id="hero-title">Reading the<br><em>traces</em> of light.</h1>
-          <p class="hero-description">I’m Aşkın Seher Bal, a physics engineer studying Photonics at Hochschule München. My work connects optical experiments, surface measurements and numerical models.</p>
-          <div class="hero-actions"><a class="button primary" href="#research">Explore my work</a><a class="text-link light-link" href="#contact">Let’s connect</a></div>
+          <p class="hero-status">M.Sc. Photonics · Hochschule München</p>
+          <h1 id="hero-title">Reading the<br><span class="gradient-text">traces of light.</span></h1>
+          <p class="hero-description">I’m Aşkın Seher Bal, a physics engineer studying Photonics in Munich. I connect optical experiments, surface measurements and numerical models to understand how light interacts with matter.</p>
+          <div class="hero-actions"><a class="button primary" href="#research">Explore my research</a><a class="button outline" href="#contact">Let’s connect</a></div>
+          <div class="hero-tags"><span>Laser–matter interaction</span><span>Optical simulation</span><span>Python &amp; data analysis</span></div>
+          <p class="hero-location">Munich, Germany <span>·</span> Open to working student opportunities</p>
         </div>
-        <figure class="hero-figure">
-          <button class="surface-study-art hero-motion-toggle" type="button" aria-label="Decorative laser-surface study" aria-describedby="motion-instructions" disabled>
-            <img src="assets/surface-study.svg" width="640" height="560" fetchpriority="high" alt="An original artistic study of laser–surface interaction: a fine beam meets a contoured surface with a central crater. Inspired by my research; not a measured result.">
-            <svg class="surface-motion" viewBox="0 0 640 560" aria-hidden="true" focusable="false">
-              <defs>
-                <linearGradient id="motion-beam-gradient" x1="320" y1="99" x2="320" y2="381" gradientUnits="userSpaceOnUse"><stop stop-color="#c4b8ff" stop-opacity="0"/><stop offset=".55" stop-color="#c4b8ff" stop-opacity=".36"/><stop offset="1" stop-color="#d8f6ff" stop-opacity=".8"/></linearGradient>
-                <radialGradient id="motion-impact-gradient"><stop stop-color="#c5e5ff" stop-opacity=".46"/><stop offset="1" stop-color="#a0d4f0" stop-opacity="0"/></radialGradient>
-              </defs>
-              <g class="motion-beam"><path d="M306 110L320 381L334 110Z" fill="url(#motion-beam-gradient)" opacity=".14"/><path d="M320 99V381" stroke="url(#motion-beam-gradient)" stroke-width="1.3"/></g>
-              <path class="motion-packet" d="M320 99V381" stroke="#d7efff" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="18 300"/>
-              <ellipse class="motion-impact" cx="320" cy="381" rx="25" ry="11" fill="url(#motion-impact-gradient)"/>
-              <circle class="motion-wave" cx="0" cy="0" r="1" fill="none" stroke="#bfc6fb" stroke-width=".9" vector-effect="non-scaling-stroke"/>
-            </svg>
+        <div class="beam-panel technical-panel" aria-labelledby="beam-title">
+          <div class="panel-heading"><h2 id="beam-title">Gaussian beam explorer</h2><span>M² = 1</span></div>
+          <button id="beam-toggle" class="beam-plot" type="button" aria-label="Gaussian beam illustration" aria-describedby="beam-description beam-instructions" disabled>
+            <canvas id="beam-canvas" width="720" height="330" aria-hidden="true">Ideal Gaussian beam propagation through a focus.</canvas>
+            <svg class="beam-fallback" viewBox="0 0 720 330" fill="none" aria-hidden="true"><path d="M40.00,115.77 L46.40,116.69 L52.80,117.62 L59.20,118.54 L65.60,119.46 L72.00,120.38 L78.40,121.30 L84.80,122.22 L91.20,123.14 L97.60,124.05 L104.00,124.96 L110.40,125.87 L116.80,126.78 L123.20,127.69 L129.60,128.59 L136.00,129.49 L142.40,130.39 L148.80,131.28 L155.20,132.17 L161.60,133.06 L168.00,133.94 L174.40,134.82 L180.80,135.69 L187.20,136.56 L193.60,137.42 L200.00,138.28 L206.40,139.13 L212.80,139.97 L219.20,140.81 L225.60,141.63 L232.00,142.44 L238.40,143.25 L244.80,144.04 L251.20,144.81 L257.60,145.57 L264.00,146.31 L270.40,147.04 L276.80,147.73 L283.20,148.41 L289.60,149.05 L296.00,149.66 L302.40,150.24 L308.80,150.77 L315.20,151.26 L321.60,151.70 L328.00,152.08 L334.40,152.41 L340.80,152.66 L347.20,152.85 L353.60,152.96 L360.00,153.00 L366.40,152.96 L372.80,152.85 L379.20,152.66 L385.60,152.41 L392.00,152.08 L398.40,151.70 L404.80,151.26 L411.20,150.77 L417.60,150.24 L424.00,149.66 L430.40,149.05 L436.80,148.41 L443.20,147.73 L449.60,147.04 L456.00,146.31 L462.40,145.57 L468.80,144.81 L475.20,144.04 L481.60,143.25 L488.00,142.44 L494.40,141.63 L500.80,140.81 L507.20,139.97 L513.60,139.13 L520.00,138.28 L526.40,137.42 L532.80,136.56 L539.20,135.69 L545.60,134.82 L552.00,133.94 L558.40,133.06 L564.80,132.17 L571.20,131.28 L577.60,130.39 L584.00,129.49 L590.40,128.59 L596.80,127.69 L603.20,126.78 L609.60,125.87 L616.00,124.96 L622.40,124.05 L628.80,123.14 L635.20,122.22 L641.60,121.30 L648.00,120.38 L654.40,119.46 L660.80,118.54 L667.20,117.62 L673.60,116.69 L680.00,115.77 L680.00,214.23 L673.60,213.31 L667.20,212.38 L660.80,211.46 L654.40,210.54 L648.00,209.62 L641.60,208.70 L635.20,207.78 L628.80,206.86 L622.40,205.95 L616.00,205.04 L609.60,204.13 L603.20,203.22 L596.80,202.31 L590.40,201.41 L584.00,200.51 L577.60,199.61 L571.20,198.72 L564.80,197.83 L558.40,196.94 L552.00,196.06 L545.60,195.18 L539.20,194.31 L532.80,193.44 L526.40,192.58 L520.00,191.72 L513.60,190.87 L507.20,190.03 L500.80,189.19 L494.40,188.37 L488.00,187.56 L481.60,186.75 L475.20,185.96 L468.80,185.19 L462.40,184.43 L456.00,183.69 L449.60,182.96 L443.20,182.27 L436.80,181.59 L430.40,180.95 L424.00,180.34 L417.60,179.76 L411.20,179.23 L404.80,178.74 L398.40,178.30 L392.00,177.92 L385.60,177.59 L379.20,177.34 L372.80,177.15 L366.40,177.04 L360.00,177.00 L353.60,177.04 L347.20,177.15 L340.80,177.34 L334.40,177.59 L328.00,177.92 L321.60,178.30 L315.20,178.74 L308.80,179.23 L302.40,179.76 L296.00,180.34 L289.60,180.95 L283.20,181.59 L276.80,182.27 L270.40,182.96 L264.00,183.69 L257.60,184.43 L251.20,185.19 L244.80,185.96 L238.40,186.75 L232.00,187.56 L225.60,188.37 L219.20,189.19 L212.80,190.03 L206.40,190.87 L200.00,191.72 L193.60,192.58 L187.20,193.44 L180.80,194.31 L174.40,195.18 L168.00,196.06 L161.60,196.94 L155.20,197.83 L148.80,198.72 L142.40,199.61 L136.00,200.51 L129.60,201.41 L123.20,202.31 L116.80,203.22 L110.40,204.13 L104.00,205.04 L97.60,205.95 L91.20,206.86 L84.80,207.78 L78.40,208.70 L72.00,209.62 L65.60,210.54 L59.20,211.46 L52.80,212.38 L46.40,213.31 L40.00,214.23Z" fill="#33c6e8" fill-opacity=".12"/><path d="M40.00,115.77 L46.40,116.69 L52.80,117.62 L59.20,118.54 L65.60,119.46 L72.00,120.38 L78.40,121.30 L84.80,122.22 L91.20,123.14 L97.60,124.05 L104.00,124.96 L110.40,125.87 L116.80,126.78 L123.20,127.69 L129.60,128.59 L136.00,129.49 L142.40,130.39 L148.80,131.28 L155.20,132.17 L161.60,133.06 L168.00,133.94 L174.40,134.82 L180.80,135.69 L187.20,136.56 L193.60,137.42 L200.00,138.28 L206.40,139.13 L212.80,139.97 L219.20,140.81 L225.60,141.63 L232.00,142.44 L238.40,143.25 L244.80,144.04 L251.20,144.81 L257.60,145.57 L264.00,146.31 L270.40,147.04 L276.80,147.73 L283.20,148.41 L289.60,149.05 L296.00,149.66 L302.40,150.24 L308.80,150.77 L315.20,151.26 L321.60,151.70 L328.00,152.08 L334.40,152.41 L340.80,152.66 L347.20,152.85 L353.60,152.96 L360.00,153.00 L366.40,152.96 L372.80,152.85 L379.20,152.66 L385.60,152.41 L392.00,152.08 L398.40,151.70 L404.80,151.26 L411.20,150.77 L417.60,150.24 L424.00,149.66 L430.40,149.05 L436.80,148.41 L443.20,147.73 L449.60,147.04 L456.00,146.31 L462.40,145.57 L468.80,144.81 L475.20,144.04 L481.60,143.25 L488.00,142.44 L494.40,141.63 L500.80,140.81 L507.20,139.97 L513.60,139.13 L520.00,138.28 L526.40,137.42 L532.80,136.56 L539.20,135.69 L545.60,134.82 L552.00,133.94 L558.40,133.06 L564.80,132.17 L571.20,131.28 L577.60,130.39 L584.00,129.49 L590.40,128.59 L596.80,127.69 L603.20,126.78 L609.60,125.87 L616.00,124.96 L622.40,124.05 L628.80,123.14 L635.20,122.22 L641.60,121.30 L648.00,120.38 L654.40,119.46 L660.80,118.54 L667.20,117.62 L673.60,116.69 L680.00,115.77 M40.00,214.23 L46.40,213.31 L52.80,212.38 L59.20,211.46 L65.60,210.54 L72.00,209.62 L78.40,208.70 L84.80,207.78 L91.20,206.86 L97.60,205.95 L104.00,205.04 L110.40,204.13 L116.80,203.22 L123.20,202.31 L129.60,201.41 L136.00,200.51 L142.40,199.61 L148.80,198.72 L155.20,197.83 L161.60,196.94 L168.00,196.06 L174.40,195.18 L180.80,194.31 L187.20,193.44 L193.60,192.58 L200.00,191.72 L206.40,190.87 L212.80,190.03 L219.20,189.19 L225.60,188.37 L232.00,187.56 L238.40,186.75 L244.80,185.96 L251.20,185.19 L257.60,184.43 L264.00,183.69 L270.40,182.96 L276.80,182.27 L283.20,181.59 L289.60,180.95 L296.00,180.34 L302.40,179.76 L308.80,179.23 L315.20,178.74 L321.60,178.30 L328.00,177.92 L334.40,177.59 L340.80,177.34 L347.20,177.15 L353.60,177.04 L360.00,177.00 L366.40,177.04 L372.80,177.15 L379.20,177.34 L385.60,177.59 L392.00,177.92 L398.40,178.30 L404.80,178.74 L411.20,179.23 L417.60,179.76 L424.00,180.34 L430.40,180.95 L436.80,181.59 L443.20,182.27 L449.60,182.96 L456.00,183.69 L462.40,184.43 L468.80,185.19 L475.20,185.96 L481.60,186.75 L488.00,187.56 L494.40,188.37 L500.80,189.19 L507.20,190.03 L513.60,190.87 L520.00,191.72 L526.40,192.58 L532.80,193.44 L539.20,194.31 L545.60,195.18 L552.00,196.06 L558.40,196.94 L564.80,197.83 L571.20,198.72 L577.60,199.61 L584.00,200.51 L590.40,201.41 L596.80,202.31 L603.20,203.22 L609.60,204.13 L616.00,205.04 L622.40,205.95 L628.80,206.86 L635.20,207.78 L641.60,208.70 L648.00,209.62 L654.40,210.54 L660.80,211.46 L667.20,212.38 L673.60,213.31 L680.00,214.23" stroke="#33c6e8" stroke-width="2"/><path d="M40 165H680M360 45V285" stroke="#7894a6" stroke-opacity=".5" stroke-dasharray="5 5"/></svg>
           </button>
-          <span class="sr-only" id="motion-instructions">Activate the artwork to pause or resume the decorative animation.</span>
-          <figcaption><span>Light meets matter.</span><a class="hero-study-link" href="#research">Explore the surface study</a></figcaption>
-        </figure>
+          <div class="beam-readouts"><div><span>Rayleigh range</span><output id="rayleigh-value">1.01 mm</output></div><div><span>Half-angle divergence</span><output id="divergence-value">15.9 mrad</output></div></div>
+          <div class="beam-controls">
+            <label for="beam-wavelength"><span>Wavelength λ</span><output id="wavelength-value" for="beam-wavelength">800 nm</output><input id="beam-wavelength" type="range" min="400" max="1100" step="10" value="800" disabled></label>
+            <label for="beam-waist"><span>Beam waist w₀</span><output id="waist-value" for="beam-waist">16 µm</output><input id="beam-waist" type="range" min="10" max="40" step="1" value="16" disabled></label>
+          </div>
+          <p id="beam-description" class="model-note">Ideal Gaussian propagation · 1/e² intensity radius. An interactive illustration, not a measured result.</p>
+          <p id="beam-instructions" class="model-hint">Adjust the sliders to explore. Click the plot to pause or resume motion.</p>
+          <noscript><p class="model-note">Enable JavaScript to adjust the beam; the static illustration remains visible.</p></noscript>
+          <dl class="profile-facts"><div><dt>Current study</dt><dd>M.Sc. Photonics · Hochschule München</dd></div><div><dt>Research focus</dt><dd>Laser processing · Optical systems</dd></div><div><dt>Tools</dt><dd>Python · Zemax OpticStudio · VASP</dd></div></dl>
+        </div>
       </div>
-      <div class="container hero-meta"><span>M.Sc. Photonics <span class="meta-divider">/</span> Hochschule München</span><span>Based in Munich, Germany</span></div>
+      <div class="container"><dl class="profile-strip"><div><dt>Current programme</dt><dd>M.Sc. <span>Photonics</span></dd></div><div><dt>B.Sc. academic record</dt><dd>3.67 <span>/ 4.00 GPA</span></dd></div><div><dt>Graduating class</dt><dd>3rd <span>/ 50 students</span></dd></div><div><dt>Research &amp; coursework</dt><dd>10 <span>reports &amp; documents</span></dd></div></dl></div>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
-        <div><p class="eyebrow">A little about me</p><h2 id="about-title">Between the lab <br>and the model.</h2></div>
+        <div><p class="eyebrow">About / Approach</p><h2 id="about-title">Physics, explored<br>through practice.</h2></div>
         <div class="about-copy"><p class="lead">My work brings together experimental physics, optical simulation and scientific computing.</p><p>I’m studying Photonics at Hochschule München, building on a Physics Engineering degree from Ankara University. My hands-on experience includes laser characterization, optical alignment and Zemax simulation.</p><p>Alongside my studies, I’m developing a Python-based laser surface processing model under academic supervision. My professional background in data analysis shapes the way I work with measurements, models and engineering reports.</p><div class="availability"><span aria-hidden="true"></span>Seeking working student roles in photonics, optical simulation or laser technology.</div></div>
       </div>
     </section>
 
+    <section class="section skills" id="skills" aria-labelledby="skills-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">Expertise / Working toolkit</p><h2 id="skills-title">From optical setups<br>to numerical models.</h2></div><p>Tools and methods connecting<br class="desktop-break"> experiment, simulation and analysis.</p></div><div class="skill-grid">
+      <div><span class="skill-icon" aria-hidden="true">◉</span><h3>Laser & optics</h3><ul><li>Optical alignment & beam propagation</li><li>Autocorrelation & M² analysis</li><li>Nonlinear optics</li></ul></div>
+      <div><span class="skill-icon" aria-hidden="true">◇</span><h3>Simulation</h3><ul><li>Zemax OpticStudio · Non-Sequential</li><li>VASP & VESTA</li><li>LS-DYNA</li></ul></div>
+      <div><span class="skill-icon code-icon" aria-hidden="true">{ }</span><h3>Programming</h3><ul><li>Python · pandas, NumPy, OpenCV</li><li>SQL & C++</li><li>VBA</li></ul></div>
+      <div><span class="skill-icon" aria-hidden="true">⌁</span><h3>Engineering & analysis</h3><ul><li>OriginPro & LabVIEW</li><li>SolidWorks & AutoCAD</li><li>Power BI & Excel</li></ul></div>
+    </div></div></section>
+
     <section class="section research" id="research" aria-labelledby="research-title">
       <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="research-title">From light to insight.</h2></div><p>Research and course projects across<br class="desktop-break"> lasers, optical design and materials.</p></div>
+        <div class="section-heading"><div><p class="eyebrow">Research / Selected work</p><h2 id="research-title">Experiments, models &amp; discoveries.</h2></div><p>Research and course projects across<br class="desktop-break"> lasers, optical design and materials.</p></div>
         <article class="featured-project">
           <figure class="project-figure project-figure--crater">
-            <a class="figure-image-link" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer" aria-label="Open the crater power series at full size (opens in a new tab)">
+            <a class="figure-image-link" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer" aria-label="View the crater power series at full size">
               <img src="assets/figures/crater-power-series.png" width="976" height="840" loading="lazy" decoding="async" alt="Four grayscale crater rows labelled 10%, 20%, 30% and 40% laser power, with a height profile across one crater at 20% power below.">
             </a>
             <figcaption><span class="figure-caption">Crater morphology across laser power settings.</span><a class="figure-source" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer">Project Study · 10–40% power · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
@@ -111,13 +122,13 @@
           <div class="featured-copy"><div class="project-kicker"><span>Project Study</span><span class="status-pill">In progress</span></div><div class="featured-overview"><h3>Modelling laser <br>surface processing.</h3><div class="featured-description"><p>Developing Python simulations to study how pulse overlap, relative laser power and scan rotation affect surface topography and roughness.</p><div class="tags"><span>Python</span><span>Surface topography</span><span>Laser processing</span></div><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Research conducted under academic supervision. Simulated trends are being compared with experimental measurements; calibration and validation are ongoing.</p><p class="note">The additional figures show measured crater topography and comparisons between model outputs and experimental roughness.</p></div></details></div></div></div>
           <details class="project-evidence"><summary>Crater analysis &amp; model comparison <span aria-hidden="true">+</span></summary><div class="evidence-gallery">
           <figure class="project-figure">
-            <a class="figure-image-link" href="assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer" aria-label="Open the crater height map and profile at full size (opens in a new tab)">
+            <a class="figure-image-link" href="assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer" aria-label="View the crater height map and profile at full size">
               <img src="assets/figures/crater-topography-profile.png?v=20261204" width="2313" height="949" loading="lazy" decoding="async" alt="Newly measured crater at 20% laser power and 200 ns: height map and centre-line profile after tilt and waviness removal. Pit volume 1,316 µm³, rim volume 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 times the pit radius; mean floor depth 2.43 µm.">
             </a>
             <figcaption><span class="figure-caption">Newly measured crater: height map and centre-line profile after tilt and waviness removal.</span><a class="figure-source" href="assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer">Project Study · 20% laser power · 200 ns · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
           </figure>
           <figure class="project-figure">
-            <a class="figure-image-link" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="Open the surface model and experiment comparison at full size (opens in a new tab)">
+            <a class="figure-image-link" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="View the surface model and experiment comparison at full size">
               <img src="assets/figures/surface-model-comparison.png" width="1432" height="502" loading="lazy" decoding="async" alt="Model 2 and model 3 surface profiles, a simulated surface after 15 passes, and a plot comparing modelled and experimental surface roughness Sa at 80% overlap across laser power settings.">
             </a>
             <figcaption><span class="figure-caption">Surface profiles and roughness: model–experiment comparison.</span><a class="figure-source" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer">Project Study · ongoing calibration · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
@@ -127,7 +138,7 @@
         <div class="project-grid">
           <article class="project-card">
             <figure class="project-figure">
-              <a class="figure-image-link" href="assets/figures/cassegrain-ray-layout.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Cassegrain ray trace at full size (opens in a new tab)">
+              <a class="figure-image-link" href="assets/figures/cassegrain-ray-layout.webp" target="_blank" rel="noopener noreferrer" aria-label="View the Cassegrain ray trace at full size">
                 <img src="assets/figures/cassegrain-ray-layout.webp" width="1027" height="489" loading="lazy" decoding="async" alt="Blue and green ray bundles reflecting between the primary and secondary mirrors of a Cassegrain telescope, then converging toward the image plane; 100 mm scale shown.">
               </a>
               <figcaption><span class="figure-caption">Cassegrain telescope ray trace in Zemax OpticStudio.</span><a class="figure-source" href="assets/reports/cassegrain-field-corrector.pdf#page=9" target="_blank" rel="noopener noreferrer">Optical design report · Figure 10, p. 9<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
@@ -136,7 +147,7 @@
           </article>
           <article class="project-card">
             <figure class="project-figure">
-              <a class="figure-image-link" href="assets/figures/beam-caustic.png" target="_blank" rel="noopener noreferrer" aria-label="Open the beam caustic measurements at full size (opens in a new tab)">
+              <a class="figure-image-link" href="assets/figures/beam-caustic.png" target="_blank" rel="noopener noreferrer" aria-label="View the beam caustic measurements at full size">
                 <img src="assets/figures/beam-caustic.png" width="989" height="590" loading="lazy" decoding="async" alt="Measured diode-laser beam radius versus distance from the lens, with red slow-axis measurements and Gaussian fit, and blue fast-axis measurements and fit.">
               </a>
               <figcaption><span class="figure-caption">Diode-laser beam caustics: measured radii and Gaussian fits.</span><a class="figure-source" href="assets/reports/beam-quality-m2.pdf#page=20" target="_blank" rel="noopener noreferrer">Beam Quality M² · Group 5 · Figure 4, p. 20<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
@@ -148,7 +159,7 @@
           <article><p class="eyebrow">Bachelor Thesis · TÜBİTAK 2209/A-funded</p><h3>Theoretical Determination of Band Alignments in Van der Waals Heterostructures</h3><p>Theoretical determination of band alignments using DFT simulations with VASP and VESTA, with optical response studied through dielectric functions.</p><div class="tags"><span>DFT</span><span>VASP / VESTA</span></div>
 
             <figure class="project-figure thesis-figure">
-              <a class="figure-image-link" href="assets/figures/band-alignments.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the calculated band alignments at full size (opens in a new tab)">
+              <a class="figure-image-link" href="assets/figures/band-alignments.webp" target="_blank" rel="noopener noreferrer" aria-label="View the calculated band alignments at full size">
                 <img src="assets/figures/band-alignments.webp" width="1400" height="513" loading="lazy" decoding="async" alt="Band-alignment schematic comparing type-II ZnS/Ga₂STe with type-I ZnS/Ga₂SeTe, including Fermi and vacuum levels.">
               </a>
               <figcaption><span class="figure-caption">Calculated band alignments in ZnS/Ga₂STe and ZnS/Ga₂SeTe heterostructures.</span><a class="figure-source" href="assets/reports/tubitak-2209a-final-report.pdf#page=17" target="_blank" rel="noopener noreferrer">TÜBİTAK 2209/A report · Figure 7, p. 17<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
@@ -297,14 +308,9 @@
       </div>
     </section>
 
-    <section class="section skills" id="skills" aria-labelledby="skills-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">Technical toolkit</p><h2 id="skills-title">At the bench. <br>Behind the model.</h2></div><p>Tools and methods connecting<br class="desktop-break"> experiment, simulation and analysis.</p></div><div class="skill-grid">
-      <div><span class="skill-icon" aria-hidden="true">◉</span><h3>Laser & optics</h3><ul><li>Optical alignment & beam propagation</li><li>Autocorrelation & M² analysis</li><li>Nonlinear optics</li></ul></div>
-      <div><span class="skill-icon" aria-hidden="true">◇</span><h3>Simulation</h3><ul><li>Zemax OpticStudio · Non-Sequential</li><li>VASP & VESTA</li><li>LS-DYNA</li></ul></div>
-      <div><span class="skill-icon code-icon" aria-hidden="true">{ }</span><h3>Programming</h3><ul><li>Python · pandas, NumPy, OpenCV</li><li>SQL & C++</li><li>VBA</li></ul></div>
-      <div><span class="skill-icon" aria-hidden="true">⌁</span><h3>Engineering & analysis</h3><ul><li>OriginPro & LabVIEW</li><li>SolidWorks & AutoCAD</li><li>Power BI & Excel</li></ul></div>
-    </div></div></section>
 
-    <section class="section background" id="background" aria-labelledby="background-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">The path so far</p><h2 id="background-title">A foundation in physics. <br>A perspective from industry.</h2></div></div><div class="background-grid">
+
+    <section class="section background" id="background" aria-labelledby="background-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">Background / Education &amp; experience</p><h2 id="background-title">A foundation in physics.<br>A perspective from industry.</h2></div></div><div class="background-grid">
       <div><h3 class="column-title">Education</h3><ol class="timeline">
         <li><p class="date">Sep 2025</p><h4>M.Sc. Photonics</h4><p class="institution">Hochschule München</p><p>Munich, Germany</p><p class="timeline-description">Optical systems, laser physics and laboratory work, alongside simulation-based research.</p></li>
         <li><p class="date">Sep 2019 — Jun 2023</p><h4>B.Sc. Physics Engineering</h4><p class="institution">Ankara University</p><p>Ankara, Türkiye</p><div class="academic-notes"><span>GPA <strong>3.67 / 4.00</strong></span><span>Ranked <strong>3rd / 50</strong></span></div><p class="timeline-description"><strong>Bachelor Thesis (TÜBİTAK 2209/A-funded):</strong> Theoretical Determination of Band Alignments in Van der Waals Heterostructures.</p></li>
@@ -319,8 +325,13 @@
       </ol></div>
     </div><div class="background-footer"><p>Languages <span>English & Turkish</span></p></div></div></section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow light">Next conversations</p><h2 id="contact-title">Let’s bring <br>ideas <em>into focus.</em></h2><p>I’m interested in working student opportunities in photonics, optical simulation and laser technology.</p></div><div class="contact-links"><p class="contact-label">Get in touch</p><a class="email-link" href="mailto:askiinseher@gmail.com">askiinseher@gmail.com</a><div class="contact-actions"><a class="button outline" href="https://www.linkedin.com/in/askin-seher-bal" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span><span class="linkedin-icon" aria-hidden="true">in</span></a><button class="copy-email" type="button" hidden>Copy email</button></div><p id="copy-status" role="status" aria-live="polite"></p><p class="contact-location">Munich, Germany · English & Turkish</p></div></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow light">Contact / New opportunities</p><h2 id="contact-title">Let’s bring ideas<br><span class="gradient-text">into focus.</span></h2><p>I’m interested in working student opportunities in photonics, optical simulation and laser technology.</p></div><div class="contact-links"><p class="contact-label">Get in touch</p><a class="email-link" href="mailto:askiinseher@gmail.com">askiinseher@gmail.com</a><div class="contact-actions"><a class="button outline" href="https://www.linkedin.com/in/askin-seher-bal" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span><span class="linkedin-icon" aria-hidden="true">in</span></a><button class="copy-email" type="button" hidden>Copy email</button></div><p id="copy-status" role="status" aria-live="polite"></p><p class="contact-location">Munich, Germany · English & Turkish</p></div></div></section>
   </main>
+  <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-title">
+    <div class="dialog-header"><h2 id="figure-dialog-title">Research figure</h2><button class="dialog-close" type="button" aria-label="Close enlarged figure">Close <span aria-hidden="true">×</span></button></div>
+    <div class="dialog-image-wrap"><img id="dialog-image" alt=""></div>
+    <div class="dialog-footer"><p id="dialog-caption"></p><a id="dialog-original" target="_blank" rel="noopener noreferrer">Open original image<span class="sr-only"> (opens in a new tab)</span></a></div>
+  </dialog>
   <footer class="site-footer"><div class="container"><a class="footer-name" href="#home">Aşkın Seher Bal <span>Photonics & optical systems</span></a><a class="back-top" href="#home">Back to top</a></div></footer>
 </body>
 </html>

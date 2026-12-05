@@ -1,62 +1,70 @@
-/* Progressive enhancement only. All content and navigation work without JavaScript. */
+/* Progressive enhancement: content, images and PDF links remain available without JavaScript. */
 'use strict';
 document.documentElement.classList.add('js');
 
+const themeButton = document.querySelector('.theme-toggle');
+function updateTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const action = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+  if (themeButton) { themeButton.setAttribute('aria-label', action); themeButton.title = action; }
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#080e18' : '#f5f8fa');
+  window.dispatchEvent(new Event('portfolio-theme-change'));
+}
+if (themeButton) {
+  themeButton.hidden = false;
+  updateTheme(document.documentElement.dataset.theme || 'dark');
+  themeButton.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    updateTheme(theme);
+    try { localStorage.setItem('portfolio-theme', theme); } catch (_) { /* Private browsing may disable storage. */ }
+  });
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#main-nav');
-const mobile = window.matchMedia('(max-width: 800px)');
-menuButton.hidden = !mobile.matches;
-
+const mobile = window.matchMedia('(max-width: 960px)');
 function closeMenu(returnFocus = false) {
-  nav.classList.remove('is-open');
-  menuButton.setAttribute('aria-expanded', 'false');
-  if (returnFocus) menuButton.focus();
+  nav?.classList.remove('is-open');
+  menuButton?.setAttribute('aria-expanded', 'false');
+  if (returnFocus) menuButton?.focus();
 }
-menuButton.addEventListener('click', () => {
-  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  nav.classList.toggle('is-open', !isOpen);
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
-});
-nav.addEventListener('click', event => {
-  const link = event.target.closest('a');
-  if (!link || !mobile.matches) return;
-  closeMenu();
-  const href = link.getAttribute('href');
-  if (href.startsWith('#')) {
-    const section = document.querySelector(href);
-    section.setAttribute('tabindex', '-1');
-    section.focus({ preventScroll: true });
-    section.addEventListener('blur', () => section.removeAttribute('tabindex'), { once: true });
-  } else menuButton.focus();
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && nav.classList.contains('is-open')) closeMenu(true);
-});
-document.addEventListener('click', event => {
-  if (!event.target.closest('.site-header')) closeMenu();
-});
-mobile.addEventListener('change', event => {
-  menuButton.hidden = !event.matches;
-  closeMenu();
-});
+if (menuButton && nav) {
+  menuButton.hidden = !mobile.matches;
+  menuButton.addEventListener('click', () => {
+    const open = menuButton.getAttribute('aria-expanded') !== 'true';
+    nav.classList.toggle('is-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || !mobile.matches) return;
+    closeMenu();
+    const section = document.getElementById(link.hash.slice(1));
+    if (section) {
+      section.setAttribute('tabindex', '-1');
+      section.focus({ preventScroll: true });
+      section.addEventListener('blur', () => section.removeAttribute('tabindex'), { once: true });
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('is-open')) closeMenu(true);
+  });
+  document.addEventListener('click', event => { if (!event.target.closest('.site-header')) closeMenu(); });
+  mobile.addEventListener('change', event => { menuButton.hidden = !event.matches; closeMenu(); });
+}
 
 const copyButton = document.querySelector('.copy-email');
 const copyStatus = document.querySelector('#copy-status');
 const emailLink = document.querySelector('.email-link');
-if (navigator.clipboard && window.isSecureContext) {
+if (copyButton && copyStatus && emailLink && navigator.clipboard && window.isSecureContext) {
   copyButton.hidden = false;
   copyButton.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(emailLink.textContent.trim());
-      copyStatus.textContent = 'Email address copied.';
-    } catch {
-      copyStatus.textContent = 'Please select the email address above to copy it.';
-    }
+    try { await navigator.clipboard.writeText(emailLink.textContent.trim()); copyStatus.textContent = 'Email address copied.'; }
+    catch (_) { copyStatus.textContent = 'Please select the email address above to copy it.'; }
   });
 }
 
-// Highlight the section nearest the top without changing navigation or keyboard focus.
-if ('IntersectionObserver' in window) {
+if (nav && 'IntersectionObserver' in window) {
   const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
@@ -70,30 +78,32 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('main > section[id]').forEach(section => observer.observe(section));
 }
 
-// Decorative motion stays optional and stops when the hero is off screen.
-const motionHero = document.querySelector('.hero');
-const motionButton = document.querySelector('.hero-motion-toggle');
-if (motionHero && motionButton) {
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let userPaused = false;
-  let heroVisible = true;
-  function updateMotion() {
-    const paused = userPaused || reducedMotion.matches;
-    motionHero.dataset.motion = paused ? 'paused' : 'playing';
-    motionHero.dataset.motionVisible = String(heroVisible && !document.hidden);
-    motionButton.disabled = reducedMotion.matches;
-    motionButton.setAttribute('aria-label', reducedMotion.matches ? 'Decorative laser-surface study; motion disabled' : paused ? 'Play decorative animation' : 'Pause decorative animation');
-    motionButton.title = reducedMotion.matches ? 'Decorative laser-surface study' : paused ? 'Click to resume animation' : 'Click to pause animation';
-  }
-  motionButton.addEventListener('click', () => { userPaused = !userPaused; updateMotion(); });
-  reducedMotion.addEventListener('change', updateMotion);
-  document.addEventListener('visibilitychange', updateMotion);
-  if ('IntersectionObserver' in window) {
-    const motionObserver = new IntersectionObserver(entries => {
-      heroVisible = entries[0].isIntersecting;
-      updateMotion();
+// Native dialog supplies modal focus containment and Escape handling. Links remain the no-JS fallback.
+const figureDialog = document.querySelector('#figure-dialog');
+if (figureDialog && typeof figureDialog.showModal === 'function') {
+  const dialogImage = document.querySelector('#dialog-image');
+  const dialogCaption = document.querySelector('#dialog-caption');
+  const originalLink = document.querySelector('#dialog-original');
+  let returnTo = null;
+  document.querySelectorAll('.figure-image-link').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const image = link.querySelector('img');
+      if (!image) return;
+      event.preventDefault();
+      returnTo = link;
+      dialogImage.src = link.href;
+      dialogImage.alt = image.alt;
+      dialogCaption.textContent = link.closest('figure')?.querySelector('.figure-caption')?.textContent || image.alt;
+      originalLink.href = link.href;
+      figureDialog.showModal();
+      document.body.classList.add('modal-open');
     });
-    motionObserver.observe(motionHero);
-  }
-  updateMotion();
+  });
+  figureDialog.querySelector('.dialog-close').addEventListener('click', () => figureDialog.close());
+  figureDialog.addEventListener('click', event => {
+    const bounds = figureDialog.getBoundingClientRect();
+    if (event.target === figureDialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) figureDialog.close();
+  });
+  figureDialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); returnTo?.focus({ preventScroll: true }); });
 }
