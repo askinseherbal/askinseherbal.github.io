@@ -332,3 +332,14 @@ html[data-theme="light"] .cosmos-background::before { opacity:.2; }
 html[data-theme="light"] .cosmos-static { opacity:.12; filter:brightness(.35) sepia(.3); }
 @media (max-width:560px) { .star-motion-toggle { right:14px; bottom:14px; } }
 @media print { .cosmos-background,.star-motion-toggle { display:none!important; } }
+
+/* Literature-based coursework, alongside the report library. */
+.coursework-group { grid-column:1/-1; }
+.presentation-card { display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); gap:32px; align-items:center; margin-top:22px; }
+.presentation-figure { border:1px solid var(--line); min-width:0; }
+.presentation-figure .figure-image-link { padding:18px; }
+.presentation-figure .figure-image-link img { width:100%; height:auto; }
+.presentation-copy { min-width:0; }
+.presentation-copy h5 { font-size:1.55rem; margin-top:12px; }
+@media(max-width:800px) { .presentation-card { grid-template-columns:1fr; gap:24px; } .coursework-group .report-group-heading { flex-wrap:wrap; } }
+@media print { .presentation-card { break-inside:avoid; } }

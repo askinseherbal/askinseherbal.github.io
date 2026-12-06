@@ -69,5 +69,19 @@
     "credit": "TÜBİTAK 2209/A final report, project leader Aşkın Seher Bal. Figure 7 appears in the study's results; its caption contains no external figure attribution.",
     "method": "Rendered PDF page 17, cropped to the complete figure and proportionally resized to 1400 × 513 pixels. Scientific colours, arrows, numerical values and English labels retained; saved as lossless WebP.",
     "interpretation": "Theoretical calculation results as presented in the source report, not experimental measurements."
+  },
+  {
+    "file": "lda-optical-system.png",
+    "source_document": "../reports/laser-doppler-anemometry.pdf",
+    "page": 5,
+    "figure": "Original reference [1], Figure 1, p. 1128",
+    "kind": "Published dual-beam LDV optical-system schematic, reproduced in coursework presentation",
+    "credit": "Molki, Khezzar and Goharzadeh (2013), DOI: 10.1088/0143-0807/34/5/1127; presentation by Aşkın Bal.",
+    "method": "Faithful render and crop of the page-5 top-left schematic with its original source caption; proportional PNG export.",
+    "dimensions_px": [
+      1400,
+      419
+    ],
+    "interpretation": "Literature-based educational schematic, not original experimental evidence or a measured system built by the portfolio owner."
   }
 ]

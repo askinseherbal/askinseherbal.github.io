@@ -9,9 +9,9 @@ An English and German portfolio covering photonics, optical design, physics rese
 - `script.js`: theme preference, mobile navigation, email copying and the enlarged-figure dialog.
 - `beam.js`: ideal Gaussian-beam calculations, canvas rendering, range controls and optional phase animation. The pure `calculateGaussianBeam` function is also exported for Node checks.
 - `hero.css`, `reports.css` and `figures.css`: retained legacy stylesheets; the current `index.html` does not load them.
-- `assets/reports/`: the ten portfolio PDFs, unchanged by the visual updates.
+- `assets/reports/`: eleven portfolio PDFs, including the literature-based LDA presentation.
 - `assets/surface-study.svg`: retained legacy decorative laser-surface artwork; the current hero does not display it.
-- `assets/figures/`: six project figures: three user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics and calculated band alignments from the TÜBİTAK final report.
+- `assets/figures/`: seven project and presentation figures: three user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics, calculated band alignments from the TÜBİTAK final report and the cited LDV system schematic.
 - `assets/figures/sources.json`: figure provenance, measurement/model distinctions and extraction notes.
 
 Open `index.html` in a browser to preview the site. A local HTTP server is useful for checking the same behavior as hosting; email copying requires a secure browser context and clipboard support. The original CV is not included, and there is no CV download link.
@@ -52,10 +52,14 @@ The crater height-map/profile was replaced on 4 December 2026 with a newly suppl
 
 English is served at /; German at /de/. The EN / DE links are in the main navigation (inside the Menu on narrow screens). They work without JavaScript; with JavaScript, the current section anchor is preserved. Each URL renders its own full-language HTML, title, description, canonical URL, Open Graph locale and JSON-LD. Reciprocal hreflang links and sitemap entries describe both editions. There is no browser-language redirect.
 
-The shared script.js and eam.js select interface copy from the document language. German beam readouts use decimal commas. The theme preference is shared across editions. Scientific figures and ten report PDFs remain unchanged in their original languages; the German page translates the surrounding descriptions and captions only. Translating the website does not add German to the owner’s stated language proficiency.
+The shared script.js and eam.js select interface copy from the document language. German beam readouts use decimal commas. The theme preference is shared across editions. Scientific figures and all eleven report PDFs retain their original languages; the German page translates the surrounding descriptions and captions only. Translating the website does not add German to the owner’s stated language proficiency.
 
 ## Star background
 
 Both language editions share an original decorative star field. `stars.js` draws deterministic stars with subtle shimmer and slow depth-dependent drift, while `styles.css` adds faint turquoise/violet atmospheric gradients. This is decorative artwork, not an astronomical map or research result. `assets/starfield.svg` provides a static no-JavaScript fallback.
 
 The star button in the lower-right corner pauses/resumes the background and remembers the preference across pages. Its accessible label follows the page language. Reduced-motion preferences and the light theme use a static drawing; the control is hidden when there is no animation to pause. Hidden tabs stop the animation. Drawing is capped at 30 frames per second, with fewer stars and a lower pixel-density cap on narrow screens. The background ignores pointer input, stays out of the accessibility tree and is omitted when printing. Scientific figures and the separate Gaussian beam explorer remain unchanged.
+
+## Laser Doppler Anemometry presentation
+
+The English and German report libraries include a literature-based Optical Measurement Technology presentation by Aşkın Bal under `#coursework`. The ten-slide PDF discusses optical velocity measurement, photodetection, signal evaluation and measurement limitations using published studies. It is not presented as the owner’s own experimental dataset. Two captions were adapted for the static PDF export by removing the words “Animated” (slide 3) and “moving” (slide 4); the original supplied file is unchanged. The AI-assisted introductory illustration retains its disclosure. The website preview is a faithful crop of the optical system schematic and its citation on slide 5, attributed to Molki et al. (2013), Fig. 1. This addition leaves the previous ten PDFs and six scientific figures unchanged.
