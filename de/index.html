@@ -21,7 +21,7 @@
   <title>Aşkın Seher Bal — Photonik & optische Systeme</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="../styles.css?v=20261212">
+  <link rel="stylesheet" href="../styles.css?v=academic-1">
   <script src="../script.js?v=i18n-1" defer></script>
   <script src="../beam.js?v=i18n-1" defer></script>
   <script src="../stars.js?v=stars-1" defer></script>
@@ -60,9 +60,9 @@
     <div class="container header-inner">
       <a class="wordmark" href="#home" aria-label="Aşkın Seher Bal, Startseite">
         <svg class="brand-optic" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M1 21h40M8 11l26 20M8 31l26-20" stroke="currentColor" stroke-opacity=".35"/><ellipse cx="21" cy="21" rx="8" ry="17" stroke="currentColor"/><circle cx="21" cy="21" r="3" fill="currentColor"/></svg>
-        <span><strong>Aşkın Seher Bal</strong><small>Physikingenieurwesen · M.Sc. Photonics</small></span>
+        <strong>Aşkın Seher Bal</strong>
       </a>
-      <nav id="main-nav" aria-label="Hauptnavigation"><a href="#about">Über mich</a><a href="#skills">Expertise</a><a href="#research">Forschung</a><a href="#background">Werdegang</a><a class="nav-contact" href="#contact">Kontakt</a><div class="language-switch" role="group" aria-label="Sprache wählen"><a href="../" lang="en" hreflang="en" data-language-link aria-label="English version">EN</a><a href="./" lang="de" hreflang="de" data-language-link aria-current="page" aria-label="Deutsche Version">DE</a></div></nav>
+      <nav id="main-nav" aria-label="Hauptnavigation"><a href="#about">Über mich</a><a href="#skills">Methoden</a><a href="#research">Forschung</a><a href="#background">Werdegang</a><a class="nav-contact" href="#contact">Kontakt</a><div class="language-switch" role="group" aria-label="Sprache wählen"><a href="../" lang="en" hreflang="en" data-language-link aria-label="English version">EN</a><a href="./" lang="de" hreflang="de" data-language-link aria-current="page" aria-label="Deutsche Version">DE</a></div></nav>
       <div class="header-controls">
         <button class="theme-toggle" type="button" aria-label="Zum hellen Design wechseln" title="Zum hellen Design wechseln" hidden><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg></button>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menü <span aria-hidden="true">+</span></button>
@@ -74,12 +74,13 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-status">M.Sc. Photonics · Hochschule München</p>
-          <h1 id="hero-title">Den Spuren<br><span class="gradient-text">des Lichts folgen.</span></h1>
-          <p class="hero-description">Ich bin Aşkın Seher Bal und studiere nach meinem Abschluss in Physikingenieurwesen Photonics in München. Mit optischen Experimenten, Oberflächenmessungen und numerischen Modellen untersuche ich die Wechselwirkung von Licht und Materie.</p>
-          <div class="hero-actions"><a class="button primary" href="#research">Forschung entdecken</a><a class="button outline" href="#contact">Kontakt aufnehmen</a></div>
-          <div class="hero-tags"><span>Laser-Materie-Wechselwirkung</span><span>Optische Simulation</span><span>Python &amp; Datenanalyse</span></div>
-          <p class="hero-location">München, Deutschland <span>·</span> Offen für Werkstudententätigkeiten</p>
+          <h1 id="hero-title">Aşkın Seher Bal</h1>
+          <p class="hero-role"><span>B.Sc. Physikingenieurwesen</span> <span>Masterstudium Photonics</span></p>
+          <p class="hero-description">In meiner Projektarbeit an der Hochschule München untersuche ich, wie Nanosekundenpulse eine Oberfläche verändern. Ich vergleiche die Kraterprofile aus meinem Python-Modell mit Messungen am Konfokalmikroskop.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#research">Projekte ansehen <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#contact">Kontakt</a>
+          </div>
         </div>
         <div class="beam-panel technical-panel" aria-labelledby="beam-title">
           <div class="panel-heading"><h2 id="beam-title">Gaußstrahl-Explorer</h2><span>M² = 1</span></div>
@@ -94,29 +95,36 @@
           </div>
           <p id="beam-description" class="model-note">Idealer Gaußstrahl · 1/e²-Intensitätsradius. Interaktive Veranschaulichung, kein Messergebnis.</p>
           <p id="beam-instructions" class="model-hint">Parameter mit den Reglern ändern. Ein Klick auf die Grafik pausiert oder startet die Bewegung.</p>
-          <noscript><p class="model-note">JavaScript aktivieren, um den Strahl anzupassen. Die statische Darstellung bleibt sichtbar.</p></noscript>
-          <dl class="profile-facts"><div><dt>Aktuelles Studium</dt><dd>M.Sc. Photonics · Hochschule München</dd></div><div><dt>Schwerpunkte</dt><dd>Laserbearbeitung · Optische Systeme</dd></div><div><dt>Werkzeuge</dt><dd>Python · Zemax OpticStudio · VASP</dd></div></dl>
+          <noscript><p class="model-note">Aktiviere JavaScript, um die Strahlparameter zu ändern.</p></noscript>
         </div>
       </div>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
-        <div><p class="eyebrow">Über mich / Arbeitsweise</p><h2 id="about-title">Physik verstehen.<br>In der Praxis.</h2></div>
-        <div class="about-copy"><p class="lead">Meine Arbeit verbindet experimentelle Physik, optische Simulation und wissenschaftliches Rechnen.</p><p>Aufbauend auf meinem Abschluss in Physikingenieurwesen an der Ankara University studiere ich Photonics an der Hochschule München. Praktische Erfahrung habe ich in der Lasercharakterisierung, der optischen Justage und der Simulation mit Zemax.</p><p>Studienbegleitend entwickle ich unter wissenschaftlicher Betreuung ein Python-basiertes Modell zur Laseroberflächenbearbeitung. Meine berufliche Erfahrung in der Datenanalyse prägt meinen Umgang mit Messdaten, Modellen und technischen Berichten.</p><div class="availability"><span aria-hidden="true"></span>Ich suche eine Werkstudententätigkeit in der Photonik, optischen Simulation oder Lasertechnik.</div></div>
+        <h2 id="about-title">Über mich</h2>
+        <div class="about-copy">
+          <p>An der Universität Ankara habe ich Physikingenieurwesen studiert. In meiner Bachelorarbeit habe ich mithilfe der Dichtefunktionaltheorie die relative Lage der Energiebänder in Van-der-Waals-Heterostrukturen untersucht.</p>
+          <p>Nach dem Studium habe ich bei IRIS Telecom in Istanbul die Netzabdeckung verschiedener Mobilfunkanbieter verglichen. In München habe ich im Optikpraktikum optische Aufbauten justiert und in Zemax Linsen und Teleskope entworfen.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section skills" id="skills" aria-labelledby="skills-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">Expertise / Methoden &amp; Werkzeuge</p><h2 id="skills-title">Vom optischen Aufbau<br>zum numerischen Modell.</h2></div><p>Werkzeuge und Methoden für<br class="desktop-break"> Experiment, Simulation und Analyse.</p></div><div class="skill-grid">
-      <div><span class="skill-icon" aria-hidden="true">◉</span><h3>Laser &amp; Optik</h3><ul><li>Optische Justage &amp; Strahlausbreitung</li><li>Autokorrelation &amp; M²-Analyse</li><li>Nichtlineare Optik</li></ul></div>
-      <div><span class="skill-icon" aria-hidden="true">◇</span><h3>Simulation</h3><ul><li>Zemax OpticStudio · Nichtsequenziell</li><li>VASP & VESTA</li><li>LS-DYNA</li></ul></div>
-      <div><span class="skill-icon code-icon" aria-hidden="true">{ }</span><h3>Programmierung</h3><ul><li>Python · pandas, NumPy, OpenCV</li><li>SQL & C++</li><li>VBA</li></ul></div>
-      <div><span class="skill-icon" aria-hidden="true">⌁</span><h3>Technik &amp; Analyse</h3><ul><li>OriginPro & LabVIEW</li><li>SolidWorks & AutoCAD</li><li>Power BI & Excel</li></ul></div>
-    </div></div></section>
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container about-grid">
+        <h2 id="skills-title">Methoden und Werkzeuge</h2>
+        <dl class="skills-list">
+          <div><dt>Laser und Optik</dt><dd>Optische Justage, Strahlausbreitung, M²-Messungen, Autokorrelation und nichtlineare Optik</dd></div>
+          <div><dt>Simulation</dt><dd>Zemax OpticStudio (nichtsequenzielles Raytracing), VASP, VESTA und LS-DYNA</dd></div>
+          <div><dt>Programmierung</dt><dd>Python (pandas, NumPy, OpenCV), SQL, C++ und VBA</dd></div>
+          <div><dt>Technik und Datenanalyse</dt><dd>OriginPro, LabVIEW, SolidWorks, AutoCAD, Power BI und Excel</dd></div>
+        </dl>
+      </div>
+    </section>
 
     <section class="section research" id="research" aria-labelledby="research-title">
       <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">Forschung / Ausgewählte Projekte</p><h2 id="research-title">Experimente, Modelle &amp; Erkenntnisse.</h2></div><p>Forschungs- und Studienprojekte zu<br class="desktop-break"> Lasern, Optikdesign und Materialien.</p></div>
+        <div class="section-heading"><h2 id="research-title">Forschung und Projekte</h2></div>
         <article class="featured-project" id="laser-study">
           <figure class="project-figure project-figure--crater">
               <a class="figure-image-link" href="../assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer" aria-label="Kraterkarten und Profile vergrößern">
@@ -124,7 +132,14 @@
               </a>
               <figcaption><span class="figure-caption">Einzelkrater bei 10, 20 und 40 % Leistung mit 200-ns-Pulsen. Oben sind die Messungen zu sehen, in der Mitte die Modellrechnungen.</span><a class="figure-source" href="../assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer">Volle Größe<span class="sr-only"> · Kraterkarten und Profile (öffnet in einem neuen Tab)</span></a></figcaption>
             </figure>
-          <div class="featured-copy"><div class="project-kicker"><span>Projektstudie</span><span class="status-pill">In Bearbeitung</span></div><div class="featured-overview"><h3>Laseroberflächen-<br>bearbeitung modellieren.</h3><div class="featured-description"><p>Ich untersuche mit Python, wie Pulsüberlappung, Laserleistung und Scanrotation die Tiefe und Rauheit laserbearbeiteter Oberflächen verändern.</p><p class="study-observation">Bei 10 und 20 % Leistung sind die gemessenen Krater tiefer als im Modell. Bei 40 % kehrt sich der Unterschied um.</p><div class="tags"><span>Python</span><span>Oberflächentopografie</span><span>Laserbearbeitung</span></div><details><summary>Einblick ins Projekt <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Die Forschung erfolgt unter wissenschaftlicher Betreuung. Simulierte Trends werden mit experimentellen Messungen verglichen; Kalibrierung und Validierung laufen noch.</p><p class="note">Die Profile durch die Kratermitte zeigen lokale Höhenunterschiede. Für die radialen Profile werden die Messwerte über den Umfang gemittelt.</p></div></details></div></div></div>
+          <div class="featured-copy">
+            <p class="project-kicker">Laufende Projektstudie</p>
+            <div class="featured-overview"><h3>Laserablation mit Nanosekundenpulsen</h3>
+            <div class="featured-description">
+              <p>In meinem Modell variiere ich Laserleistung, Pulsüberlappung und Scanrotation. So untersuche ich, wie sich die einzelnen Parameter auf die Abtragstiefe und die Oberflächenrauheit auswirken.</p>
+              <p class="study-observation">Bei 10 und 20 % Laserleistung sind die gemessenen Krater tiefer als in meinem Modell. Bei 40 % überschätzt das Modell die Tiefe.</p>
+              <details><summary>So vergleiche ich die Profile <span aria-hidden="true">+</span></summary>
+              <div class="detail-content"><p>Im Rahmen meiner betreuten Projektarbeit kalibriere ich das Modell weiter und überprüfe die Vorhersagen anhand der Messdaten.</p><p class="note">Die Profile durch die Kratermitte zeigen lokale Höhenunterschiede. Für die radialen Profile werden die Messwerte über den Umfang gemittelt.</p></div></details></div></div></div>
           <details class="project-evidence">
             <summary>Kraterprofile und Schmelzströmung<span aria-hidden="true">+</span></summary>
             <div class="evidence-gallery">
@@ -180,7 +195,10 @@
               </a>
               <figcaption><span class="figure-caption">Strahlengang eines Cassegrain-Teleskops in Zemax OpticStudio.</span><a class="figure-source" href="../assets/reports/cassegrain-field-corrector.pdf#page=9" target="_blank" rel="noopener noreferrer">Optikdesign-Bericht · Abbildung 10, S. 9<span class="sr-only"> (öffnet PDF in einem neuen Tab)</span></a></figcaption>
             </figure>
-            <div class="card-body"><p class="eyebrow">Optikdesign-Labor</p><h3>Licht verfolgen.<br>Systeme entwerfen.</h3><p>Nichtsequenzielle Raytracing-Modelle in Zemax OpticStudio mit Streulicht- und Ausbreitungsanalyse.</p><div class="tags"><span>Zemax OpticStudio</span><span>Raytracing</span></div><details><summary>Projektdetails <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Die Workshops behandelten Kellner-Okulare, Schmidt- und Cassegrain-Teleskope sowie Petzval- und Retrofokusobjektive.</p></div></details><a class="project-report-link" href="#optical-reports">5 Optikdesign-Berichte ansehen</a></div>
+            <div class="card-body">
+              <h3>Optikdesign mit Zemax</h3>
+              <p>Mit Zemax OpticStudio habe ich den Strahlengang in Linsen und Teleskopen simuliert und Streulicht mit nichtsequenziellen Modellen untersucht.</p>
+              <details><summary>Projektdetails <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Die Workshops behandelten Kellner-Okulare, Schmidt- und Cassegrain-Teleskope sowie Petzval- und Retrofokusobjektive.</p></div></details><a class="project-report-link" href="#optical-reports">5 Optikdesign-Berichte ansehen</a></div>
           </article>
           <article class="project-card">
             <figure class="project-figure">
@@ -189,11 +207,15 @@
               </a>
               <figcaption><span class="figure-caption">Strahlkaustiken eines Diodenlasers: gemessene Radien und Gaußanpassungen.</span><a class="figure-source" href="../assets/reports/beam-quality-m2.pdf#page=20" target="_blank" rel="noopener noreferrer">Strahlqualität M² · Gruppe 5 · Abbildung 4, S. 20<span class="sr-only"> (öffnet PDF in einem neuen Tab)</span></a></figcaption>
             </figure>
-            <div class="card-body"><p class="eyebrow">Laserphysik &amp; Labor</p><h3>Den Strahl<br>charakterisieren.</h3><p>Optische Justage, Autokorrelationsmessungen und M²-Analyse, ergänzt durch theoretische Modellierung und Datenanalyse.</p><div class="tags"><span>Strahlqualität</span><span>Nichtlineare Optik</span></div><details><summary>Projektdetails <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Bestimmung gaußscher Strahlparameter und Auswertung von Experimenten zur nichtlinearen Optik. Die Laborarbeit an der Hochschule München umfasste Diodenlaser, Spektralmessungen, Photodioden, optische Fasern und OTDR.</p></div></details><a class="project-report-link" href="#laser-reports">4 Laserphysik-Dokumente ansehen</a></div>
+            <div class="card-body">
+              <h3>Strahlqualität und Autokorrelation</h3>
+              <p>In unserer Laborgruppe haben wir den Strahlradius eines Diodenlasers an mehreren Positionen gemessen, um M² zu bestimmen. Ultrakurze Pulse haben wir mit Autokorrelation untersucht.</p>
+              <details><summary>Projektdetails <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Bestimmung gaußscher Strahlparameter und Auswertung von Experimenten zur nichtlinearen Optik. Die Laborarbeit an der Hochschule München umfasste Diodenlaser, Spektralmessungen, Photodioden, optische Fasern und OTDR.</p></div></details><a class="project-report-link" href="#laser-reports">4 Laserphysik-Dokumente ansehen</a></div>
           </article>
         </div>
         <div class="additional-projects">
-          <article><p class="eyebrow">Bachelorarbeit · Gefördert durch TÜBİTAK 2209/A</p><h3>Theoretische Bestimmung der Bandausrichtung in Van-der-Waals-Heterostrukturen</h3><p>Theoretische Bestimmung von Bandausrichtungen mittels DFT-Simulationen mit VASP und VESTA; Untersuchung der optischen Antwort anhand dielektrischer Funktionen.</p><div class="tags"><span>DFT</span><span>VASP / VESTA</span></div>
+          <article><p class="eyebrow">Bachelorarbeit · Gefördert durch TÜBİTAK 2209/A</p><h3>Theoretische Bestimmung der Bandausrichtung in Van-der-Waals-Heterostrukturen</h3>
+            <p>Mit VASP und VESTA habe ich die Bandlagen von ZnS/Ga₂STe und ZnS/Ga₂SeTe untersucht. Anhand der dielektrischen Funktionen habe ich auch die optische Antwort dieser Strukturen analysiert.</p>
 
             <figure class="project-figure thesis-figure">
               <a class="figure-image-link" href="../assets/figures/band-alignments.webp" target="_blank" rel="noopener noreferrer" aria-label="Berechnete Bandausrichtungen in voller Größe ansehen">
@@ -209,14 +231,17 @@
                 <a href="../assets/reports/tubitak-2209a-final-report.pdf" download type="application/pdf">Herunterladen<span class="sr-only">: TÜBİTAK-2209/A-Abschlussbericht, englische Portfoliofassung (PDF)</span></a>
               </div>
             </div>
-            <p class="report-edition-note">Portfoliofassung ohne die administrative Rechnungsseite.</p>
           </article>
-          <article><p class="eyebrow">Technologie- &amp; Innovationsmanagement</p><h3>6G GreenWave</h3><p>Ein Teamprojekt mit Rohde &amp; Schwarz / Hochschule München zu Innovationsstrategie, Marktanalyse und einem Markteinführungskonzept.</p><div class="tags"><span>Innovationsstrategie</span><span>Marktanalyse</span></div></article>
+          <article>
+            <p class="eyebrow">Technologie- und Innovationsmanagement</p>
+            <h3>6G GreenWave</h3>
+            <p>In einem Teamprojekt mit Rohde &amp; Schwarz und der Hochschule München haben wir mögliche Märkte und Wege zur Markteinführung von 6G GreenWave untersucht.</p>
+          </article>
         </div>
         <section class="project-library" id="reports" aria-labelledby="library-title">
           <div class="library-heading">
-            <div><p class="eyebrow">Im Detail</p><h3 id="library-title">Berichte &amp; Präsentationen.</h3></div>
-            <p>Einblicke in Entwurf, Messungen und Auswertungen meiner Studienprojekte. Die PDFs bleiben in ihrer englischen Originalfassung.</p>
+            <h3 id="library-title">Berichte und Präsentationen</h3>
+            <p>Alle PDFs sind auf Englisch.</p>
           </div>
           <div class="report-groups">
             <section class="report-group" id="optical-reports" aria-labelledby="optical-reports-title">
@@ -361,29 +386,35 @@
               </article>
             </section>
           </div>
-          <p class="library-note">Autorenangaben und Quellenverweise bleiben erhalten. Gruppenarbeiten und literaturbasierte Präsentationen sind im jeweiligen Eintrag gekennzeichnet.</p>
         </section>
       </div>
     </section>
 
 
 
-    <section class="section background" id="background" aria-labelledby="background-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">Werdegang / Studium &amp; Erfahrung</p><h2 id="background-title">Fundiert in der Physik.<br>Geprägt durch die Praxis.</h2></div></div><div class="background-grid">
+    <section class="section background" id="background" aria-labelledby="background-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="background-title">Studium und Berufserfahrung</h2></div>
+        <div class="background-grid">
       <div><h3 class="column-title">Studium</h3><ol class="timeline">
-        <li><p class="date">Sept. 2025</p><h4>M.Sc. Photonics</h4><p class="institution">Hochschule München</p><p>München, Deutschland</p><p class="timeline-description">Optische Systeme, Laserphysik und Laborarbeit sowie simulationsgestützte Forschung.</p></li>
+        <li><p class="date">Seit September 2025</p><h4>M.Sc. Photonics</h4><p class="institution">Hochschule München</p><p>München, Deutschland</p></li>
         <li><p class="date">Sept. 2019 — Juni 2023</p><h4>B.Sc. Physikingenieurwesen</h4><p class="institution">Ankara University</p><p>Ankara, Türkiye</p><div class="academic-notes"><span>GPA <strong>3,67 / 4,00</strong></span><span>Rang <strong>3 / 50</strong></span></div><p class="timeline-description"><strong>Bachelorarbeit (gefördert durch TÜBİTAK 2209/A):</strong> Theoretische Bestimmung der Bandausrichtung in Van-der-Waals-Heterostrukturen.</p></li>
       </ol></div>
       <div><h3 class="column-title">Berufserfahrung</h3><ol class="timeline">
         <li><p class="date">März 2024 — Okt. 2025 · Vollzeit</p><h4>Datenanalyse &amp; Reporting</h4><p class="institution">IRIS Telecom · Istanbul, Türkiye</p>
-          <p class="timeline-description">Aufbereitung umfangreicher Mobilfunk-Drive-Test-Protokolle aus Swissqual, Nemo und TEMS zu strukturierten Datensätzen. Verbesserung der Messgenauigkeit und Analyseeffizienz in netzbetreiberübergreifenden Benchmark-Projekten.</p>
-          <p class="timeline-description">Analyse der LTE- und 3G-Netzleistung anhand von HF-Parametern, KPIs und geobasierten Bewertungen der Netzabdeckung.</p>
-          <p class="timeline-description">Erstellung von Benchmark-Berichten und Netzabdeckungsanalysen mit Excel, IRIS Optimiser, MapInfo und Power BI, um Messdaten in nachvollziehbare technische Erkenntnisse zu überführen.</p>
-        </li>
+            <p class="timeline-description">Ich habe Messfahrtdaten aus Swissqual, Nemo und TEMS für den Vergleich mehrerer Mobilfunknetze aufbereitet. Mit Funkmesswerten, Netzkennzahlen und Positionsdaten habe ich die LTE- und 3G-Abdeckung der Anbieter verglichen.</p>
+            <p class="timeline-description">Mit Excel, IRIS Optimiser, MapInfo und Power BI habe ich die Netzabdeckung ausgewertet und Vergleichsberichte erstellt.</p></li>
         <li><p class="date">Juli 2022 — Sept. 2022</p><h4>Praktikum in Forschung &amp; Entwicklung</h4><p class="institution">Kuzgun Tech · Ankara, Türkiye</p><p class="timeline-description">Untersuchung des Einflusses verschiedener Materialien auf das Verhalten bei ballistischen Einschlägen in LS-DYNA-Simulationen; Unterstützung bei Bauteiltests und Materialvergleichen.</p><p class="timeline-description">Entwicklung eines Python-Werkzeugs für strukturierte Excel-Berichte und verschlüsselte XML-Exporte mit pandas, NumPy und OpenCV.</p></li>
       </ol></div>
     </div><div class="background-footer"><p>Sprachen <span>Englisch &amp; Türkisch</span></p></div></div></section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow light">Kontakt / Neue Möglichkeiten</p><h2 id="contact-title">Ideen gemeinsam<br><span class="gradient-text">in den Fokus rücken.</span></h2><p>Ich interessiere mich für Werkstudententätigkeiten in der Photonik, optischen Simulation und Lasertechnik.</p></div><div class="contact-links"><p class="contact-label">Kontakt aufnehmen</p><a class="email-link" href="mailto:askiinseher@gmail.com">askiinseher@gmail.com</a><div class="contact-actions"><a class="button outline" href="https://www.linkedin.com/in/askin-seher-bal" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(öffnet in einem neuen Tab)</span><span class="linkedin-icon" aria-hidden="true">in</span></a><button class="copy-email" type="button" hidden>E-Mail kopieren</button></div><p id="copy-status" role="status" aria-live="polite"></p><p class="contact-location">München, Deutschland · Englisch &amp; Türkisch</p></div></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contact-title">Kontakt</h2>
+          <p>Ich suche eine Werkstudentenstelle in der Photonik, der optischen Simulation oder der Lasertechnik.</p>
+        </div>
+        <div class="contact-links"><a class="email-link" href="mailto:askiinseher@gmail.com">askiinseher@gmail.com</a><div class="contact-actions"><a class="button outline" href="https://www.linkedin.com/in/askin-seher-bal" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(öffnet in einem neuen Tab)</span><span class="linkedin-icon" aria-hidden="true">in</span></a><button class="copy-email" type="button" hidden>E-Mail kopieren</button></div><p id="copy-status" role="status" aria-live="polite"></p><p class="contact-location">München, Deutschland</p></div></div></section>
   </main>
   <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-title">
     <div class="dialog-header"><h2 id="figure-dialog-title">Abbildung aus der Forschung</h2><button class="dialog-close" type="button" aria-label="Vergrößerte Abbildung schließen">Schließen <span aria-hidden="true">×</span></button></div>
