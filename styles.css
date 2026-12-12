@@ -130,9 +130,9 @@ details[open]>summary>span { transform:rotate(45deg); }
 .project-evidence { grid-column:1/-1; margin:0; padding:0 26px; }
 .project-evidence>summary { padding:22px 0; }
 .evidence-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; padding-bottom:26px; }
-.evidence-gallery .project-figure:last-child { grid-column:1/-1; }
+.evidence-gallery .project-figure:last-child:nth-child(odd) { grid-column:1/-1; }
 .evidence-gallery .figure-image-link { padding:clamp(10px,1.3vw,20px); }
-.evidence-gallery .project-figure:last-child img { max-width:1000px; }
+.evidence-gallery .project-figure:last-child:nth-child(odd) img { max-width:1000px; }
 #laser-study .featured-copy { align-self:center; }
 #laser-study .project-figure--crater img { max-height:530px; }
 #laser-study .project-figure--crater .figure-image-link { padding:12px; }

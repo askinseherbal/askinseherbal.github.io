@@ -51,14 +51,6 @@
     "interpretation": "Results shown as ongoing project work; no claim of validated model agreement."
   },
   {
-    "file": "surface-model-comparison.png",
-    "source": "Project Study figure supplied directly by the portfolio owner",
-    "kind": "Modelled surface profiles and surface map; model–experiment roughness comparison",
-    "conditions": "Map labelled 15 passes (80% / 25%); roughness comparison at 80% overlap",
-    "method": "Original supplied PNG copied byte-for-byte; axes, legends, scientific colours and annotations preserved.",
-    "interpretation": "Results shown as ongoing project work; no claim of validated model agreement."
-  },
-  {
     "file": "band-alignments.webp",
     "source_document": "../reports/tubitak-2209a-final-report.pdf",
     "page": 17,
