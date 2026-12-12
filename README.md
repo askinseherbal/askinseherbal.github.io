@@ -11,7 +11,7 @@ An English and German portfolio covering photonics, optical design, physics rese
 - `hero.css`, `reports.css` and `figures.css`: retained legacy stylesheets; the current `index.html` does not load them.
 - `assets/reports/`: thirteen portfolio PDFs, including the literature-based LDA presentation.
 - `assets/surface-study.svg`: retained legacy decorative laser-surface artwork; the current hero does not display it.
-- `assets/figures/`: ten project and presentation figures: six user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics, calculated band alignments from the TÜBİTAK final report and the cited LDV system schematic.
+- `assets/figures/`: eleven project and presentation figures: seven user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics, calculated band alignments from the TÜBİTAK final report and the cited LDV system schematic.
 - `assets/figures/sources.json`: figure provenance, measurement/model distinctions and extraction notes.
 
 Open `index.html` in a browser to preview the site. A local HTTP server is useful for checking the same behavior as hosting; email copying requires a secure browser context and clipboard support. The original CV is not included, and there is no CV download link.
@@ -44,7 +44,7 @@ The canonical URL, Open Graph URL and structured data in `index.html`, the sitem
 
 ## Research assets and provenance
 
-The portfolio includes thirteen PDFs and ten scientific figures. Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and `assets/figures/sources.json`. Scientific colours, labels and data are preserved. The hero explorer is separate from these research assets. Reports retain their author credits, including collaborative laboratory work and the co-authored presentation. The TÜBİTAK report remains the English portfolio copy with the administrative invoice page omitted. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
+The portfolio includes thirteen PDFs and eleven scientific figures. Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and `assets/figures/sources.json`. Scientific colours, labels and data are preserved. The hero explorer is separate from these research assets. Reports retain their author credits, including collaborative laboratory work and the co-authored presentation. The TÜBİTAK report remains the English portfolio copy with the administrative invoice page omitted. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
 
 The crater height-map/profile was replaced on 4 December 2026 with a newly supplied measurement at 20% laser power and 200 ns, after tilt and waviness removal. The original supplied PNG is preserved byte-for-byte, with matching dimensions, caption and accessible description. The plot reports pit 1,316 µm³, rim 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 times the pit radius; mean floor depth is 2.43 µm. This is a new measurement, not a recalculation of the earlier dataset. No quantitative uncertainty was supplied; the pit-minus-rim volume is not claimed as removal yield or simulation validation. Calibration and validation of the surface processing model remain ongoing.
 
@@ -68,7 +68,7 @@ The preview under `#coursework` shows the author’s own schematic based on Molk
 
 ## Project Study figures
 
-The main image under `#laser-study` compares measured and modelled 200 ns craters. Expand the two galleries for radial profiles and melt-flow models, or for ablation depth and surface roughness. The 30 ns depth plot shows model sensitivity to a ±25% change in absorptivity. The 200 ns pocket roughness plot is a separate measurement series. Original PNGs and captions are preserved. See `assets/figures/sources.json` for provenance.
+The main image under `#laser-study` compares measured and modelled 200 ns craters. Expand the two galleries for radial profiles and melt-flow models, or for ablation depth and surface roughness. The 30 ns depth plot shows model sensitivity to a ±25% change in absorptivity. The 200 ns pocket roughness plot is a separate measurement series. The expanded `#droplet-study` section compares measured roughness with predictions with and without droplet deposition in Figure 10. The full image includes the original caption. The table shows the two selected pocket floor samples. Original PNGs and captions are preserved. See `assets/figures/sources.json` for provenance.
 
 ## Group projects
 

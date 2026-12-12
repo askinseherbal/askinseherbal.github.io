@@ -126,5 +126,19 @@
       408
     ],
     "sha256": "3f55384d2672579f867ee24288811137f282862f25418ee127c7f226096308e8"
+  },
+  {
+    "file": "ejected-droplets.png",
+    "source": "Project Study figure supplied by Aşkın Seher Bal on 12 December 2026",
+    "figure": "Figure 10",
+    "caption": "Single craters and pocket floors at 20% and 40% power. The pocket floors were machined with 80% overlap and 15 passes.",
+    "alt": "Height maps of single craters and pocket floors at 20% and 40% power. Each row compares measurements with simulations without and with droplets, from left to right.",
+    "method": "The full PNG preserves the caption, axes and colour scales. The inline view shows all twelve panels. Each row has its own colour scale.",
+    "conditions": "200 ns pulses at 20% and 40% power. Pocket floors at 80% overlap after 15 passes. Each reported measurement covers an 82.4 × 82.4 µm area.",
+    "dimensions_px": [
+      948,
+      1155
+    ],
+    "sha256": "ebf880aa0e69b12fe6c177482464bdaaa100a5efe59028175f4fecc92d0c7864"
   }
 ]

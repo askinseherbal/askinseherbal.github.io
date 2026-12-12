@@ -336,3 +336,49 @@ html[data-theme="light"] .cosmos-static { opacity:.12; filter:brightness(.35) se
 .presentation-copy h5 { font-size:1.55rem; margin-top:12px; }
 @media(max-width:800px) { .presentation-card { grid-template-columns:1fr; gap:24px; } .coursework-group .report-group-heading { flex-wrap:wrap; } }
 @media print { .presentation-card { break-inside:avoid; } }
+
+/* Figure 10 — the complete unmodified PNG, including the report caption, opens on click. */
+#droplet-study { scroll-margin-block-start: 0; }
+.droplet-comparison {
+  display:grid; grid-template-columns: minmax(0,1.14fr) minmax(0,1fr);
+  gap:clamp(28px,4.1vw,65px); padding:0 clamp(0px,1.2vw,22px) 30px 0;
+  align-items:center;
+}
+.droplet-comparison .figure-image-link {
+  display:block; position:relative; padding:0; border-radius:3px; overflow:hidden;
+  width:100%; aspect-ratio:838/954;
+}
+.droplet-comparison .figure-image-link img {
+  position:absolute; width:113.1265%; max-width:none; height:auto; left:-6.5632%; top:-3.67%;
+}
+.droplet-comparison figcaption {min-width:0; color:var(--muted); font-size:1rem; line-height:1.6; text-wrap:pretty;}
+.droplet-comparison .eyebrow {color:var(--accent); margin:0 0 11px;}
+.droplet-comparison h4 {
+  font:400 clamp(1.7rem,2.55vw,2.32rem)/1.14 Georgia,Cambria,serif;
+  letter-spacing:-.02em; color:var(--ink); margin:0 0 16px;
+}
+.droplet-comparison table {border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; color:var(--ink); margin:23px 0 21px; font-variant-numeric:tabular-nums;}
+.droplet-comparison caption {text-align:left; font-size:1rem; font-weight:600; padding-bottom:9px;}
+.droplet-comparison th,.droplet-comparison td { text-align:right; font-weight:400; border-block:1px solid var(--line); padding:8px 0 8px 10px; }
+.droplet-comparison th:first-child {text-align:left; padding-left:0;}
+.droplet-comparison thead th {font-size:.875rem; color:var(--muted);}
+.droplet-comparison tbody tr:first-child > * {font-weight:600;}
+.droplet-comparison .droplet-result {color:var(--ink);}
+.droplet-comparison .droplet-note {font-size:.84rem; margin-top:12px; line-height:1.55;}
+.droplet-comparison .project-report-link {gap:8px; margin-top:10px; align-items:center; min-height:40px;}
+.droplet-comparison .project-report-link::after {content:""; width:.85em; height:.85em; background:currentColor; clip-path:polygon(15% 0,100% 0,100% 85%,88% 85%,88% 21%,9% 100%,0 91%,79% 12%,15% 12%);}
+@media(max-width:980px) {
+  .droplet-comparison {grid-template-columns:minmax(0,1fr); gap:22px; max-width:645px; margin-inline:auto; padding-right:0;}
+  .droplet-comparison figcaption {font-size:.95rem;}
+}
+@media(max-width:560px) {
+  .droplet-comparison {padding-bottom:15px;}
+  .droplet-comparison h4 {font-size:1.8rem; }
+  .droplet-comparison table {font-size:.875rem; margin-block:18px;}
+  .droplet-comparison th,.droplet-comparison td {padding-block:7px; padding-inline-start:6px;}
+  .droplet-comparison caption {font-size:.92rem;}
+}
+@media print {
+  .droplet-comparison .figure-image-link img {max-height:none;}
+  .droplet-comparison {break-inside:avoid;}
+}

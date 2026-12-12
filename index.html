@@ -20,7 +20,7 @@
   <title>Aşkın Seher Bal — Photonics & Optical Systems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="styles.css?v=gallery-2">
+  <link rel="stylesheet" href="styles.css?v=droplets-1">
   <script src="script.js?v=i18n-1" defer></script>
   <script src="beam.js?v=i18n-1" defer></script>
   <script src="stars.js?v=stars-1" defer></script>
@@ -179,6 +179,32 @@
             </figure>
 
             </div>
+          </details>
+          <details class="project-evidence" id="droplet-study" open>
+            <summary>Ejected droplets and surface roughness<span aria-hidden="true">+</span></summary>
+            <figure class="droplet-comparison">
+              <a class="figure-image-link" href="assets/figures/ejected-droplets.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge Figure 10 and read the full caption">
+                <img src="assets/figures/ejected-droplets.png" width="948" height="1155" alt="Height maps of single craters and pocket floors at 20% and 40% power. Each row compares measurements with simulations without and with droplets, from left to right.">
+              </a>
+              <figcaption>
+                <p class="eyebrow">Figure 10 · 200 ns pulses</p>
+                <h4>Do droplets explain the roughness?</h4>
+                <p>I ran the model with and without droplets landing back on the surface. The top two rows show single craters. The bottom two show the floors of machined pockets.</p>
+                <table>
+                  <caption>Pocket floor roughness <i>S</i><sub>a</sub> (µm)</caption>
+                  <thead><tr><th scope="col">Laser power</th><th scope="col">20%</th><th scope="col">40%</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Measured</th><td>1.96</td><td>11.66</td></tr>
+                    <tr><th scope="row">Model without droplets</th><td>0.57</td><td>0.70</td></tr>
+                    <tr><th scope="row">Model with droplets</th><td>1.27</td><td>2.40</td></tr>
+                  </tbody>
+                </table>
+                <p class="droplet-result">Including droplets brings the model closer to both measurements. At 40% power, the measured roughness is still nearly five times the prediction.</p>
+                <p class="droplet-note">Each measured roughness value refers to an 82.4 × 82.4 µm patch of the pocket floor. Colour scales vary by row.</p>
+                <a class="project-report-link" href="assets/figures/ejected-droplets.png" target="_blank" rel="noopener noreferrer">Open the original figure<span class="sr-only"> (opens in a new tab)</span></a>
+                <span class="figure-caption sr-only">Single craters and pocket floors at 20% and 40% power. The pocket floors were machined with 80% overlap and 15 passes.</span>
+              </figcaption>
+            </figure>
           </details>
         </article>
         <div class="project-grid">

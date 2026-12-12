@@ -21,7 +21,7 @@
   <title>Aşkın Seher Bal — Photonik & optische Systeme</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="../styles.css?v=gallery-2">
+  <link rel="stylesheet" href="../styles.css?v=droplets-1">
   <script src="../script.js?v=i18n-1" defer></script>
   <script src="../beam.js?v=i18n-1" defer></script>
   <script src="../stars.js?v=stars-1" defer></script>
@@ -180,6 +180,32 @@
             </figure>
 
             </div>
+          </details>
+          <details class="project-evidence" id="droplet-study" open>
+            <summary>Ausgeworfene Tröpfchen und Oberflächenrauheit<span aria-hidden="true">+</span></summary>
+            <figure class="droplet-comparison">
+              <a class="figure-image-link" href="../assets/figures/ejected-droplets.png" target="_blank" rel="noopener noreferrer" aria-label="Abbildung 10 mit vollständiger Bildunterschrift vergrößern">
+                <img src="../assets/figures/ejected-droplets.png" width="948" height="1155" alt="Höhenkarten von Einzelkratern und Taschenböden bei 20 und 40 % Leistung. Jede Reihe zeigt von links nach rechts die Messung sowie das Modell ohne und mit Tröpfchen.">
+              </a>
+              <figcaption>
+                <p class="eyebrow">Abbildung 10 · 200-ns-Pulse</p>
+                <h4>Erklären die Tröpfchen die Rauheit?</h4>
+                <p>Ich habe die Oberfläche mit und ohne zurückfallende Tröpfchen simuliert. Die oberen beiden Reihen zeigen Einzelkrater, die unteren beiden die Böden der mit dem Laser erzeugten Taschen.</p>
+                <table>
+                  <caption>Rauheit am Taschengrund <i>S</i><sub>a</sub> (µm)</caption>
+                  <thead><tr><th scope="col">Laserleistung</th><th scope="col">20&nbsp;%</th><th scope="col">40&nbsp;%</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Messung</th><td>1,96</td><td>11,66</td></tr>
+                    <tr><th scope="row">Modell ohne Tröpfchen</th><td>0,57</td><td>0,70</td></tr>
+                    <tr><th scope="row">Modell mit Tröpfchen</th><td>1,27</td><td>2,40</td></tr>
+                  </tbody>
+                </table>
+                <p class="droplet-result">Mit Tröpfchen kommt das Modell beiden Messwerten näher. Bei 40 % Leistung ist die gemessene Rauheit aber immer noch fast fünfmal so hoch wie der berechnete Wert.</p>
+                <p class="droplet-note">Die Rauheitswerte wurden auf jeweils 82,4 × 82,4 µm großen Ausschnitten des Taschenbodens gemessen. Die Farbskala gilt jeweils für eine Reihe.</p>
+                <a class="project-report-link" href="../assets/figures/ejected-droplets.png" target="_blank" rel="noopener noreferrer">Originalabbildung öffnen<span class="sr-only"> (öffnet in einem neuen Tab)</span></a>
+                <span class="figure-caption sr-only">Einzelkrater und Taschenböden bei 20 und 40 % Leistung. Die Taschen entstanden bei 80 % Überlappung in 15 Durchgängen.</span>
+              </figcaption>
+            </figure>
           </details>
         </article>
         <div class="project-grid">
