@@ -6,4 +6,4 @@ The TUBITAK 2209/A final report is a 28-page portfolio copy; an administrative i
 
 Public availability does not grant a license to reuse these documents.
 
-`laser-doppler-anemometry.pdf` is a ten-slide literature-based coursework presentation by Aşkın Bal. The experimental results are attributed to published studies, not presented as original measurements by the portfolio owner. Its two animation-related captions were adapted for static viewing; references, scientific content and the disclosure on the AI-assisted introduction figure remain intact.
+`laser-doppler-anemometry.pdf` — The ten-slide presentation *Laser Anemometry by Interference* by Aşkın Seher Bal uses published measurements to explain how the velocity profile develops in laminar pipe flow. This portfolio edition preserves the slides of the PDF supplied on 12 December 2026. Only the embedded document properties were updated to reflect the title and author on the cover and remove template keywords.

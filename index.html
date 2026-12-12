@@ -20,7 +20,7 @@
   <title>Aşkın Seher Bal — Photonics & Optical Systems</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="styles.css?v=lda-1">
+  <link rel="stylesheet" href="styles.css?v=20261212">
   <script src="script.js?v=i18n-1" defer></script>
   <script src="beam.js?v=i18n-1" defer></script>
   <script src="stars.js?v=stars-1" defer></script>
@@ -116,28 +116,60 @@
     <section class="section research" id="research" aria-labelledby="research-title">
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow">Research / Selected work</p><h2 id="research-title">Experiments, models &amp; discoveries.</h2></div><p>Research and course projects across<br class="desktop-break"> lasers, optical design and materials.</p></div>
-        <article class="featured-project">
+        <article class="featured-project" id="laser-study">
           <figure class="project-figure project-figure--crater">
+              <a class="figure-image-link" href="assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge crater maps and profiles">
+                <img src="assets/figures/crater-maps-and-profiles.png" width="906" height="997" loading="lazy" decoding="async" alt="Measured and modelled height maps above centreline profiles. The measured craters are deeper than the model predicts at 10% and 20% power, and shallower at 40%.">
+              </a>
+              <figcaption><span class="figure-caption">Single craters at 10%, 20% and 40% power with 200 ns pulses. The upper row shows measurements and the middle row shows the model.</span><a class="figure-source" href="assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer">View full size<span class="sr-only"> · Crater maps and profiles (opens in a new tab)</span></a></figcaption>
+            </figure>
+          <div class="featured-copy"><div class="project-kicker"><span>Project Study</span><span class="status-pill">In progress</span></div><div class="featured-overview"><h3>Modelling laser <br>surface processing.</h3><div class="featured-description"><p>I use Python to study how pulse overlap, laser power and scan rotation affect the depth and roughness of laser-machined surfaces.</p><p class="study-observation">At 10% and 20% power, the measured craters are deeper than the model predicts. At 40%, the model predicts a deeper crater than the measurement shows.</p><div class="tags"><span>Python</span><span>Surface topography</span><span>Laser processing</span></div><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Research conducted under academic supervision. Simulated trends are being compared with experimental measurements; calibration and validation are ongoing.</p><p class="note">Centreline profiles show a single slice through each crater. Radial profiles average the measured height around the crater at each radius.</p></div></details></div></div></div>
+          <details class="project-evidence">
+            <summary>Crater profiles and melt flow<span aria-hidden="true">+</span></summary>
+            <div class="evidence-gallery">
+              <figure class="project-figure">
             <a class="figure-image-link" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer" aria-label="View the crater power series at full size">
               <img src="assets/figures/crater-power-series.png" width="976" height="840" loading="lazy" decoding="async" alt="Four grayscale crater rows labelled 10%, 20%, 30% and 40% laser power, with a height profile across one crater at 20% power below.">
             </a>
             <figcaption><span class="figure-caption">Crater morphology across laser power settings.</span><a class="figure-source" href="assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer">Project Study · 10–40% power · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
           </figure>
-          <div class="featured-copy"><div class="project-kicker"><span>Project Study</span><span class="status-pill">In progress</span></div><div class="featured-overview"><h3>Modelling laser <br>surface processing.</h3><div class="featured-description"><p>Developing Python simulations to study how pulse overlap, relative laser power and scan rotation affect surface topography and roughness.</p><div class="tags"><span>Python</span><span>Surface topography</span><span>Laser processing</span></div><details><summary>Inside the project <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Research conducted under academic supervision. Simulated trends are being compared with experimental measurements; calibration and validation are ongoing.</p><p class="note">The additional figures show measured crater topography and comparisons between model outputs and experimental roughness.</p></div></details></div></div></div>
-          <details class="project-evidence"><summary>Crater analysis &amp; model comparison <span aria-hidden="true">+</span></summary><div class="evidence-gallery">
-          <figure class="project-figure">
+              <figure class="project-figure">
+              <a class="figure-image-link" href="assets/figures/crater-radial-models.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge radial profiles">
+                <img src="assets/figures/crater-radial-models.png" width="867" height="684" loading="lazy" decoding="async" alt="Six radial profiles for 200 ns pulses at 8–40% power. Thick lines show azimuthally averaged measurements. Thin lines compare four melt-flow models.">
+              </a>
+              <figcaption><span class="figure-caption">How recoil pressure, surface tension and Marangoni flow affect the predicted crater rim.</span><a class="figure-source" href="assets/figures/crater-radial-models.png" target="_blank" rel="noopener noreferrer">View full size<span class="sr-only"> · Radial profiles (opens in a new tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
             <a class="figure-image-link" href="assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer" aria-label="View the crater height map and profile at full size">
               <img src="assets/figures/crater-topography-profile.png?v=20261204" width="2313" height="949" loading="lazy" decoding="async" alt="Newly measured crater at 20% laser power and 200 ns: height map and centre-line profile after tilt and waviness removal. Pit volume 1,316 µm³, rim volume 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 times the pit radius; mean floor depth 2.43 µm.">
             </a>
             <figcaption><span class="figure-caption">Newly measured crater: height map and centre-line profile after tilt and waviness removal.</span><a class="figure-source" href="assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer">Project Study · 20% laser power · 200 ns · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
           </figure>
-          <figure class="project-figure">
+            </div>
+          </details>
+          <details class="project-evidence">
+            <summary>Ablation depth and surface roughness<span aria-hidden="true">+</span></summary>
+            <div class="evidence-gallery">
+              <figure class="project-figure">
+              <a class="figure-image-link" href="assets/figures/ablation-depth-overlap.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge depth and overlap">
+                <img src="assets/figures/ablation-depth-overlap.png" width="921" height="436" loading="lazy" decoding="async" alt="Depth versus peak fluence at 60%, 70% and 80% overlap. Open squares show single measurements, circles show repeats, and triangles mark areas above the untreated surface.">
+              </a>
+              <figcaption><span class="figure-caption">Ablation depth after 15 passes with 30 ns pulses. The grey band shows how the model responds to a ±25% change in absorptivity.</span><a class="figure-source" href="assets/figures/ablation-depth-overlap.png" target="_blank" rel="noopener noreferrer">View full size<span class="sr-only"> · Depth and overlap (opens in a new tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
+              <a class="figure-image-link" href="assets/figures/pocket-floor-roughness.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge pocket roughness">
+                <img src="assets/figures/pocket-floor-roughness.png" width="909" height="408" loading="lazy" decoding="async" alt="Three plots show mean surface roughness Sₐ against peak fluence, accumulated fluence and pocket depth for 60%, 70% and 80% overlap.">
+              </a>
+              <figcaption><span class="figure-caption">Floor roughness of pockets machined with 200 ns pulses at three overlap settings. Crosses mark the 30-pass measurements at 10% power.</span><a class="figure-source" href="assets/figures/pocket-floor-roughness.png" target="_blank" rel="noopener noreferrer">View full size<span class="sr-only"> · Pocket roughness (opens in a new tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
             <a class="figure-image-link" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="View the surface model and experiment comparison at full size">
               <img src="assets/figures/surface-model-comparison.png" width="1432" height="502" loading="lazy" decoding="async" alt="Model 2 and model 3 surface profiles, a simulated surface after 15 passes, and a plot comparing modelled and experimental surface roughness Sa at 80% overlap across laser power settings.">
             </a>
             <figcaption><span class="figure-caption">Surface profiles and roughness: model–experiment comparison.</span><a class="figure-source" href="assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer">Project Study · ongoing calibration · View full-size<span class="sr-only"> (opens in a new tab)</span></a></figcaption>
           </figure>
-</div></details>
+            </div>
+          </details>
         </article>
         <div class="project-grid">
           <article class="project-card">
@@ -310,19 +342,19 @@
               <div class="report-group-heading"><h4 id="coursework-title">Presentations / Coursework</h4><span>1 presentation</span></div>
               <article class="report-item presentation-card" aria-labelledby="lda-title">
                 <figure class="project-figure presentation-figure">
-                  <a class="figure-image-link" href="assets/figures/lda-optical-system.png" target="_blank" rel="noopener noreferrer" aria-label="Enlarge the laser Doppler optical system schematic">
-                    <img src="assets/figures/lda-optical-system.png" width="1400" height="419" loading="lazy" decoding="async" alt="Dual-beam laser Doppler velocimetry schematic: laser, transmitter optics, two beams crossing in the flow, receiver, photodetector and signal processor.">
+                  <a class="figure-image-link" href="assets/figures/lda-optical-system.png?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Enlarge the laser Doppler optical system schematic">
+                    <img src="assets/figures/lda-optical-system.png?v=20261212" width="2076" height="544" loading="lazy" decoding="async" alt="Two laser beams intersect in a transparent pipe. The probe collects scattered light and sends it to the photodetector for signal processing.">
                   </a>
-                  <figcaption><span class="figure-caption">Dual-beam LDV system, reproduced in the presentation from Molki et al. (2013), Fig. 1.</span><a class="figure-source" href="assets/reports/laser-doppler-anemometry.pdf#page=5" target="_blank" rel="noopener noreferrer">Presentation · Slide 5<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
+                  <figcaption><span class="figure-caption">Laser Doppler velocimetry in a pipe. Schematic by Aşkın Seher Bal, based on Molki et al. (2013).</span><a class="figure-source" href="assets/reports/laser-doppler-anemometry.pdf?v=20261212#page=2" target="_blank" rel="noopener noreferrer">Presentation · Slide 2<span class="sr-only"> (opens PDF in a new tab)</span></a></figcaption>
                 </figure>
                 <div class="presentation-copy">
                   <p class="report-kind">Literature-based coursework presentation</p>
                   <h5 id="lda-title">Laser Doppler Anemometry</h5>
-                  <p class="report-description">Optical velocity measurement in laminar pipe flow: beam interference, photodetection, signal processing and measurement limitations.</p>
-                  <p class="report-edition-note">Based on published studies, including Molki et al. (2013). Experimental plots come from the cited literature.</p>
-                  <div class="report-bottom"><p class="report-meta">English · 10 slides · 0.9 MB</p><div class="report-actions">
-                    <a href="assets/reports/laser-doppler-anemometry.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">View PDF<span class="sr-only">: Laser Doppler Anemometry (opens PDF in a new tab)</span></a>
-                    <a href="assets/reports/laser-doppler-anemometry.pdf" download type="application/pdf">Download<span class="sr-only">: Laser Doppler Anemometry (PDF)</span></a>
+                  <p class="report-description">How does the speed of water change from the centre of a pipe to its wall? I explain how scattered light from individual particles reveals the velocity profile of laminar flow.</p>
+                  <p class="report-edition-note">Using measurements published by Molki et al. (2013), I explain how to extract the Doppler frequency and why measurements near the wall are difficult.</p>
+                  <div class="report-bottom"><p class="report-meta">English · 10 slides · 0.6 MB</p><div class="report-actions">
+                    <a href="assets/reports/laser-doppler-anemometry.pdf?v=20261212" target="_blank" rel="noopener noreferrer" type="application/pdf">View PDF<span class="sr-only">: Laser Doppler Anemometry (opens PDF in a new tab)</span></a>
+                    <a href="assets/reports/laser-doppler-anemometry.pdf?v=20261212" download type="application/pdf">Download<span class="sr-only">: Laser Doppler Anemometry (PDF)</span></a>
                   </div></div>
                 </div>
               </article>

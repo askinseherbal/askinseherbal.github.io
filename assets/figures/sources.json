@@ -73,15 +73,66 @@
   {
     "file": "lda-optical-system.png",
     "source_document": "../reports/laser-doppler-anemometry.pdf",
-    "page": 5,
-    "figure": "Original reference [1], Figure 1, p. 1128",
-    "kind": "Published dual-beam LDV optical-system schematic, reproduced in coursework presentation",
-    "credit": "Molki, Khezzar and Goharzadeh (2013), DOI: 10.1088/0143-0807/34/5/1127; presentation by Aşkın Bal.",
-    "method": "Faithful render and crop of the page-5 top-left schematic with its original source caption; proportional PNG export.",
+    "page": 2,
+    "kind": "Optical measurement schematic for laser Doppler velocimetry in a transparent pipe",
+    "credit": "Schematic by Aşkın Seher Bal based on Molki, Khezzar and Goharzadeh (2013), DOI 10.1088/0143-0807/34/5/1127.",
+    "method": "Rendered and cropped from slide 2 of the updated presentation. Source attribution is repeated in the website caption.",
     "dimensions_px": [
-      1400,
-      419
+      2076,
+      544
     ],
-    "interpretation": "Literature-based educational schematic, not original experimental evidence or a measured system built by the portfolio owner."
+    "sha256": "8b4201027d785ebb4c7af5dee1b6cc1abc3acf5e7776d45e366ff61a34c858b4"
+  },
+  {
+    "file": "crater-maps-and-profiles.png",
+    "source": "Project Study figure supplied by Aşkın Seher Bal on 12 December 2026",
+    "figure": "Figure 3",
+    "caption": "Single craters at 10%, 20% and 40% power with 200 ns pulses. The upper row shows measurements and the middle row shows the model.",
+    "alt": "Measured and modelled height maps above centreline profiles. The measured craters are deeper than the model predicts at 10% and 20% power, and shallower at 40%.",
+    "method": "Original PNG preserved with its full caption, scale bars, symbols and axes.",
+    "dimensions_px": [
+      906,
+      997
+    ],
+    "sha256": "35f496a9176d6fa71725b95e65eebba6c84708a046d0c0001fdc9e2827015a57"
+  },
+  {
+    "file": "crater-radial-models.png",
+    "source": "Project Study figure supplied by Aşkın Seher Bal on 12 December 2026",
+    "figure": "Figure 2",
+    "caption": "How recoil pressure, surface tension and Marangoni flow affect the predicted crater rim.",
+    "alt": "Six radial profiles for 200 ns pulses at 8–40% power. Thick lines show azimuthally averaged measurements. Thin lines compare four melt-flow models.",
+    "method": "Original PNG preserved with its full caption, scale bars, symbols and axes.",
+    "dimensions_px": [
+      867,
+      684
+    ],
+    "sha256": "a5cf7cbf604e65b96ea560f927a75e75268644e5c9c0aaddf31cb4718f29857b"
+  },
+  {
+    "file": "ablation-depth-overlap.png",
+    "source": "Project Study figure supplied by Aşkın Seher Bal on 12 December 2026",
+    "figure": "Figure 4",
+    "caption": "Ablation depth after 15 passes with 30 ns pulses. The grey band shows how the model responds to a ±25% change in absorptivity.",
+    "alt": "Depth versus peak fluence at 60%, 70% and 80% overlap. Open squares show single measurements, circles show repeats, and triangles mark areas above the untreated surface.",
+    "method": "Original PNG preserved with its full caption, scale bars, symbols and axes.",
+    "dimensions_px": [
+      921,
+      436
+    ],
+    "sha256": "4314d530be13ca310d6e9e582a357554ec294870eb200211f4c74491ff931946"
+  },
+  {
+    "file": "pocket-floor-roughness.png",
+    "source": "Project Study figure supplied by Aşkın Seher Bal on 12 December 2026",
+    "figure": "Figure 8",
+    "caption": "Floor roughness of pockets machined with 200 ns pulses at three overlap settings. Crosses mark the 30-pass measurements at 10% power.",
+    "alt": "Three plots show mean surface roughness Sₐ against peak fluence, accumulated fluence and pocket depth for 60%, 70% and 80% overlap.",
+    "method": "Original PNG preserved with its full caption, scale bars, symbols and axes.",
+    "dimensions_px": [
+      909,
+      408
+    ],
+    "sha256": "3f55384d2672579f867ee24288811137f282862f25418ee127c7f226096308e8"
   }
 ]

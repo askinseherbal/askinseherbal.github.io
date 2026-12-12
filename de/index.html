@@ -21,7 +21,7 @@
   <title>Aşkın Seher Bal — Photonik & optische Systeme</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (_) {}</script>
-  <link rel="stylesheet" href="../styles.css?v=lda-1">
+  <link rel="stylesheet" href="../styles.css?v=20261212">
   <script src="../script.js?v=i18n-1" defer></script>
   <script src="../beam.js?v=i18n-1" defer></script>
   <script src="../stars.js?v=stars-1" defer></script>
@@ -95,7 +95,7 @@
           <p id="beam-description" class="model-note">Idealer Gaußstrahl · 1/e²-Intensitätsradius. Interaktive Veranschaulichung, kein Messergebnis.</p>
           <p id="beam-instructions" class="model-hint">Parameter mit den Reglern ändern. Ein Klick auf die Grafik pausiert oder startet die Bewegung.</p>
           <noscript><p class="model-note">JavaScript aktivieren, um den Strahl anzupassen. Die statische Darstellung bleibt sichtbar.</p></noscript>
-          <dl class="profile-facts"><div><dt>Aktuelles Studium</dt><dd>M.Sc. Photonics · Hochschule München</dd></div><div><dt>Forschungsschwerpunkte</dt><dd>Laserbearbeitung · Optische Systeme</dd></div><div><dt>Werkzeuge</dt><dd>Python · Zemax OpticStudio · VASP</dd></div></dl>
+          <dl class="profile-facts"><div><dt>Aktuelles Studium</dt><dd>M.Sc. Photonics · Hochschule München</dd></div><div><dt>Schwerpunkte</dt><dd>Laserbearbeitung · Optische Systeme</dd></div><div><dt>Werkzeuge</dt><dd>Python · Zemax OpticStudio · VASP</dd></div></dl>
         </div>
       </div>
     </section>
@@ -117,28 +117,60 @@
     <section class="section research" id="research" aria-labelledby="research-title">
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow">Forschung / Ausgewählte Projekte</p><h2 id="research-title">Experimente, Modelle &amp; Erkenntnisse.</h2></div><p>Forschungs- und Studienprojekte zu<br class="desktop-break"> Lasern, Optikdesign und Materialien.</p></div>
-        <article class="featured-project">
+        <article class="featured-project" id="laser-study">
           <figure class="project-figure project-figure--crater">
+              <a class="figure-image-link" href="../assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer" aria-label="Kraterkarten und Profile vergrößern">
+                <img src="../assets/figures/crater-maps-and-profiles.png" width="906" height="997" loading="lazy" decoding="async" alt="Höhenkarten und Profile durch die Kratermitte. Bei 10 und 20 % Leistung sind die gemessenen Krater tiefer als im Modell, bei 40 % flacher.">
+              </a>
+              <figcaption><span class="figure-caption">Einzelkrater bei 10, 20 und 40 % Leistung mit 200-ns-Pulsen. Oben sind die Messungen zu sehen, in der Mitte die Modellrechnungen.</span><a class="figure-source" href="../assets/figures/crater-maps-and-profiles.png" target="_blank" rel="noopener noreferrer">Volle Größe<span class="sr-only"> · Kraterkarten und Profile (öffnet in einem neuen Tab)</span></a></figcaption>
+            </figure>
+          <div class="featured-copy"><div class="project-kicker"><span>Projektstudie</span><span class="status-pill">In Bearbeitung</span></div><div class="featured-overview"><h3>Laseroberflächen-<br>bearbeitung modellieren.</h3><div class="featured-description"><p>Ich untersuche mit Python, wie Pulsüberlappung, Laserleistung und Scanrotation die Tiefe und Rauheit laserbearbeiteter Oberflächen verändern.</p><p class="study-observation">Bei 10 und 20 % Leistung sind die gemessenen Krater tiefer als im Modell. Bei 40 % kehrt sich der Unterschied um.</p><div class="tags"><span>Python</span><span>Oberflächentopografie</span><span>Laserbearbeitung</span></div><details><summary>Einblick ins Projekt <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Die Forschung erfolgt unter wissenschaftlicher Betreuung. Simulierte Trends werden mit experimentellen Messungen verglichen; Kalibrierung und Validierung laufen noch.</p><p class="note">Die Profile durch die Kratermitte zeigen lokale Höhenunterschiede. Für die radialen Profile werden die Messwerte über den Umfang gemittelt.</p></div></details></div></div></div>
+          <details class="project-evidence">
+            <summary>Kraterprofile und Schmelzströmung<span aria-hidden="true">+</span></summary>
+            <div class="evidence-gallery">
+              <figure class="project-figure">
             <a class="figure-image-link" href="../assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer" aria-label="Kraterreihe in voller Größe ansehen">
               <img src="../assets/figures/crater-power-series.png" width="976" height="840" loading="lazy" decoding="async" alt="Vier Graustufenaufnahmen von Kraterreihen bei 10 %, 20 %, 30 % und 40 % Laserleistung. Darunter ein Höhenprofil durch einen Krater bei 20 % Leistung.">
             </a>
             <figcaption><span class="figure-caption">Kratermorphologie bei unterschiedlichen Laserleistungen.</span><a class="figure-source" href="../assets/figures/crater-power-series.png" target="_blank" rel="noopener noreferrer">Projektstudie · 10–40 % Leistung · Volle Größe<span class="sr-only"> (öffnet in einem neuen Tab)</span></a></figcaption>
           </figure>
-          <div class="featured-copy"><div class="project-kicker"><span>Projektstudie</span><span class="status-pill">In Bearbeitung</span></div><div class="featured-overview"><h3>Laseroberflächen-<br>bearbeitung modellieren.</h3><div class="featured-description"><p>Entwicklung von Python-Simulationen zur Untersuchung des Einflusses von Pulsüberlappung, relativer Laserleistung und Scanrotation auf Oberflächentopografie und Rauheit.</p><div class="tags"><span>Python</span><span>Oberflächentopografie</span><span>Laserbearbeitung</span></div><details><summary>Einblick ins Projekt <span aria-hidden="true">+</span></summary><div class="detail-content"><p>Die Forschung erfolgt unter wissenschaftlicher Betreuung. Simulierte Trends werden mit experimentellen Messungen verglichen; Kalibrierung und Validierung laufen noch.</p><p class="note">Die weiteren Abbildungen zeigen gemessene Kratertopografien sowie Vergleiche zwischen Modellergebnissen und experimentell bestimmter Rauheit.</p></div></details></div></div></div>
-          <details class="project-evidence"><summary>Krateranalyse &amp; Modellvergleich <span aria-hidden="true">+</span></summary><div class="evidence-gallery">
-          <figure class="project-figure">
+              <figure class="project-figure">
+              <a class="figure-image-link" href="../assets/figures/crater-radial-models.png" target="_blank" rel="noopener noreferrer" aria-label="Radiale Profile vergrößern">
+                <img src="../assets/figures/crater-radial-models.png" width="867" height="684" loading="lazy" decoding="async" alt="Sechs radiale Profile für 200-ns-Pulse bei 8 bis 40 % Leistung. Dicke Linien zeigen die über den Umfang gemittelten Messwerte. Dünne Linien vergleichen vier Modelle der Schmelzströmung.">
+              </a>
+              <figcaption><span class="figure-caption">Einfluss von Rückstoßdruck, Oberflächenspannung und Marangoni-Strömung auf den modellierten Kraterrand.</span><a class="figure-source" href="../assets/figures/crater-radial-models.png" target="_blank" rel="noopener noreferrer">Volle Größe<span class="sr-only"> · Radiale Profile (öffnet in einem neuen Tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
             <a class="figure-image-link" href="../assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer" aria-label="Kraterhöhenkarte und Profil in voller Größe ansehen">
               <img src="../assets/figures/crater-topography-profile.png?v=20261204" width="2313" height="949" loading="lazy" decoding="async" alt="Neu vermessener Krater bei 20 % Laserleistung und 200 ns: Höhenkarte und mittiges Linienprofil nach Entfernung von Neigung und Welligkeit. Vertiefungsvolumen 1.316 µm³, Randvolumen 410 µm³ und Differenz 906 µm³ innerhalb des 1,7-fachen Kraterradius; mittlere Tiefe am Kraterboden 2,43 µm.">
             </a>
             <figcaption><span class="figure-caption">Neu vermessener Krater: Höhenkarte und mittiges Linienprofil nach Entfernung von Neigung und Welligkeit.</span><a class="figure-source" href="../assets/figures/crater-topography-profile.png?v=20261204" target="_blank" rel="noopener noreferrer">Projektstudie · 20 % Laserleistung · 200 ns · Volle Größe<span class="sr-only"> (öffnet in einem neuen Tab)</span></a></figcaption>
           </figure>
-          <figure class="project-figure">
+            </div>
+          </details>
+          <details class="project-evidence">
+            <summary>Abtragstiefe und Oberflächenrauheit<span aria-hidden="true">+</span></summary>
+            <div class="evidence-gallery">
+              <figure class="project-figure">
+              <a class="figure-image-link" href="../assets/figures/ablation-depth-overlap.png" target="_blank" rel="noopener noreferrer" aria-label="Tiefe und Überlappung vergrößern">
+                <img src="../assets/figures/ablation-depth-overlap.png" width="921" height="436" loading="lazy" decoding="async" alt="Tiefe über der Spitzenfluenz bei 60, 70 und 80 % Überlappung. Offene Quadrate zeigen Einzelmessungen, Kreise Wiederholungsmessungen und Dreiecke Bereiche oberhalb der unbehandelten Oberfläche.">
+              </a>
+              <figcaption><span class="figure-caption">Abtragstiefe nach 15 Durchgängen mit 30-ns-Pulsen. Das graue Band zeigt, wie das Modell auf eine Änderung des Absorptionsgrads um ±25 % reagiert.</span><a class="figure-source" href="../assets/figures/ablation-depth-overlap.png" target="_blank" rel="noopener noreferrer">Volle Größe<span class="sr-only"> · Tiefe und Überlappung (öffnet in einem neuen Tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
+              <a class="figure-image-link" href="../assets/figures/pocket-floor-roughness.png" target="_blank" rel="noopener noreferrer" aria-label="Taschenrauheit vergrößern">
+                <img src="../assets/figures/pocket-floor-roughness.png" width="909" height="408" loading="lazy" decoding="async" alt="Drei Diagramme zeigen die mittlere Rauheit Sₐ in Abhängigkeit von Spitzenfluenz, kumulierter Fluenz und Taschentiefe bei 60, 70 und 80 % Überlappung.">
+              </a>
+              <figcaption><span class="figure-caption">Bodenrauheit von Taschen, die mit 200-ns-Pulsen bei drei Überlappungsgraden erzeugt wurden. Kreuze markieren 30 Durchgänge bei 10 % Leistung.</span><a class="figure-source" href="../assets/figures/pocket-floor-roughness.png" target="_blank" rel="noopener noreferrer">Volle Größe<span class="sr-only"> · Taschenrauheit (öffnet in einem neuen Tab)</span></a></figcaption>
+            </figure>
+              <figure class="project-figure">
             <a class="figure-image-link" href="../assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="Vergleich von Oberflächenmodell und Experiment in voller Größe ansehen">
               <img src="../assets/figures/surface-model-comparison.png" width="1432" height="502" loading="lazy" decoding="async" alt="Oberflächenprofile der Modelle 2 und 3, eine simulierte Oberfläche nach 15 Durchgängen und ein Vergleich der simulierten und gemessenen Oberflächenrauheit Sa bei 80 % Überlappung für verschiedene Laserleistungen.">
             </a>
             <figcaption><span class="figure-caption">Oberflächenprofile und Rauheit: Vergleich von Modell und Experiment.</span><a class="figure-source" href="../assets/figures/surface-model-comparison.png" target="_blank" rel="noopener noreferrer">Projektstudie · Kalibrierung läuft · Volle Größe<span class="sr-only"> (öffnet in einem neuen Tab)</span></a></figcaption>
           </figure>
-</div></details>
+            </div>
+          </details>
         </article>
         <div class="project-grid">
           <article class="project-card">
@@ -311,19 +343,19 @@
               <div class="report-group-heading"><h4 id="coursework-title">Präsentationen / Studienarbeiten</h4><span>1 Präsentation</span></div>
               <article class="report-item presentation-card" aria-labelledby="lda-title">
                 <figure class="project-figure presentation-figure">
-                  <a class="figure-image-link" href="../assets/figures/lda-optical-system.png" target="_blank" rel="noopener noreferrer" aria-label="Schema des Laser-Doppler-Messsystems vergrößern">
-                    <img src="../assets/figures/lda-optical-system.png" width="1400" height="419" loading="lazy" decoding="async" alt="Schema der Zweistrahl-Laser-Doppler-Velocimetrie: Laser, Sendeoptik, zwei sich in der Strömung kreuzende Strahlen, Empfangsoptik, Photodetektor und Signalprozessor.">
+                  <a class="figure-image-link" href="../assets/figures/lda-optical-system.png?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Schema des Laser-Doppler-Messsystems vergrößern">
+                    <img src="../assets/figures/lda-optical-system.png?v=20261212" width="2076" height="544" loading="lazy" decoding="async" alt="Zwei Laserstrahlen kreuzen sich in einem transparenten Rohr. Das rückgestreute Licht gelangt über die Sonde zum Photodetektor und zur Signalverarbeitung.">
                   </a>
-                  <figcaption><span class="figure-caption">Zweistrahl-LDV-System nach Molki et al. (2013), Abb. 1, wie in der Präsentation wiedergegeben.</span><a class="figure-source" href="../assets/reports/laser-doppler-anemometry.pdf#page=5" target="_blank" rel="noopener noreferrer">Präsentation · Folie 5<span class="sr-only"> (öffnet PDF in einem neuen Tab)</span></a></figcaption>
+                  <figcaption><span class="figure-caption">Laser-Doppler-Messung im Rohr. Eigene Skizze von Aşkın Seher Bal nach Molki et al. (2013).</span><a class="figure-source" href="../assets/reports/laser-doppler-anemometry.pdf?v=20261212#page=2" target="_blank" rel="noopener noreferrer">Präsentation · Folie 2<span class="sr-only"> (öffnet PDF in einem neuen Tab)</span></a></figcaption>
                 </figure>
                 <div class="presentation-copy">
                   <p class="report-kind">Literaturbasierte Seminarpräsentation</p>
                   <h5 id="lda-title">Laser-Doppler-Anemometrie</h5>
-                  <p class="report-description">Optische Geschwindigkeitsmessung in laminarer Rohrströmung: Strahlinterferenz, Photodetektion, Signalverarbeitung und Grenzen der Messmethode.</p>
-                  <p class="report-edition-note">Auf Grundlage veröffentlichter Studien, unter anderem von Molki et al. (2013). Die experimentellen Diagramme stammen aus der zitierten Literatur.</p>
-                  <div class="report-bottom"><p class="report-meta">Englisch · 10 Folien · 0,9 MB</p><div class="report-actions">
-                    <a href="../assets/reports/laser-doppler-anemometry.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">PDF ansehen<span class="sr-only">: Laser-Doppler-Anemometrie (öffnet PDF in einem neuen Tab)</span></a>
-                    <a href="../assets/reports/laser-doppler-anemometry.pdf" download type="application/pdf">Herunterladen<span class="sr-only">: Laser-Doppler-Anemometrie (PDF)</span></a>
+                  <p class="report-description">Wie verändert sich die Strömungsgeschwindigkeit von der Rohrmitte bis zur Wand? Ich zeige, wie sich aus den Lichtsignalen einzelner Teilchen ein Geschwindigkeitsprofil der laminaren Rohrströmung bestimmen lässt.</p>
+                  <p class="report-edition-note">Anhand der Messdaten von Molki et al. (2013) erläutere ich die Auswertung der Dopplerfrequenz und die Grenzen der Messung in Wandnähe.</p>
+                  <div class="report-bottom"><p class="report-meta">Englisch · 10 Folien · 0,6 MB</p><div class="report-actions">
+                    <a href="../assets/reports/laser-doppler-anemometry.pdf?v=20261212" target="_blank" rel="noopener noreferrer" type="application/pdf">PDF ansehen<span class="sr-only">: Laser-Doppler-Anemometrie (öffnet PDF in einem neuen Tab)</span></a>
+                    <a href="../assets/reports/laser-doppler-anemometry.pdf?v=20261212" download type="application/pdf">Herunterladen<span class="sr-only">: Laser-Doppler-Anemometrie (PDF)</span></a>
                   </div></div>
                 </div>
               </article>
