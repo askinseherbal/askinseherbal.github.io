@@ -9,7 +9,7 @@ An English and German portfolio covering photonics, optical design, physics rese
 - `script.js`: theme preference, mobile navigation, email copying and the enlarged-figure dialog.
 - `beam.js`: ideal Gaussian-beam calculations, canvas rendering, range controls and optional phase animation. The pure `calculateGaussianBeam` function is also exported for Node checks.
 - `hero.css`, `reports.css` and `figures.css`: retained legacy stylesheets; the current `index.html` does not load them.
-- `assets/reports/`: thirteen portfolio PDFs, including the literature-based LDA presentation.
+- `assets/reports/`: fifteen portfolio PDFs, including the literature-based LDA presentation.
 - `assets/surface-study.svg`: retained legacy decorative laser-surface artwork; the current hero does not display it.
 - `assets/figures/`: eleven project and presentation figures: seven user-supplied Project Study figures, a Cassegrain ray-trace layout, measured beam caustics, calculated band alignments from the TÜBİTAK final report and the cited LDV system schematic.
 - `assets/figures/sources.json`: figure provenance, measurement/model distinctions and extraction notes.
@@ -44,7 +44,7 @@ The canonical URL, Open Graph URL and structured data in `index.html`, the sitem
 
 ## Research assets and provenance
 
-The portfolio includes thirteen PDFs and eleven scientific figures. Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and `assets/figures/sources.json`. Scientific colours, labels and data are preserved. The hero explorer is separate from these research assets. Reports retain their author credits, including collaborative laboratory work and the co-authored presentation. The TÜBİTAK report remains the English portfolio copy with the administrative invoice page omitted. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
+The portfolio includes fifteen PDFs and eleven scientific figures. Project figures show experimental measurements, simulations, theoretical calculations and optical layouts, identified in their captions and `assets/figures/sources.json`. Scientific colours, labels and data are preserved. The hero explorer is separate from these research assets. Reports retain their author credits, including collaborative laboratory work and the co-authored presentation. The TÜBİTAK report remains the English portfolio copy with the administrative invoice page omitted. No license to reuse the reports or figures is granted by their inclusion in this portfolio.
 
 The crater height-map/profile was replaced on 4 December 2026 with a newly supplied measurement at 20% laser power and 200 ns, after tilt and waviness removal. The original supplied PNG is preserved byte-for-byte, with matching dimensions, caption and accessible description. The plot reports pit 1,316 µm³, rim 410 µm³ and pit-minus-rim volume 906 µm³ within 1.7 times the pit radius; mean floor depth is 2.43 µm. This is a new measurement, not a recalculation of the earlier dataset. No quantitative uncertainty was supplied; the pit-minus-rim volume is not claimed as removal yield or simulation validation. Calibration and validation of the surface processing model remain ongoing.
 
@@ -52,7 +52,7 @@ The crater height-map/profile was replaced on 4 December 2026 with a newly suppl
 
 English is served at /; German at /de/. The EN / DE links are in the main navigation (inside the Menu on narrow screens). They work without JavaScript; with JavaScript, the current section anchor is preserved. Each URL renders its own full-language HTML, title, description, canonical URL, Open Graph locale and JSON-LD. Reciprocal hreflang links and sitemap entries describe both editions. There is no browser-language redirect.
 
-The shared `script.js` and `beam.js` select interface copy from the document language. German beam readouts use decimal commas. The theme preference is shared across editions. Scientific figures and all thirteen report PDFs retain their original languages; the German page translates the surrounding descriptions and captions only. Translating the website does not add German to the owner’s stated language proficiency.
+The shared `script.js` and `beam.js` select interface copy from the document language. German beam readouts use decimal commas. The theme preference is shared across editions. Scientific figures and all fifteen report PDFs retain their original languages; the German page translates the surrounding descriptions and captions only. Translating the website does not add German to the owner’s stated language proficiency.
 
 ## Star background
 
